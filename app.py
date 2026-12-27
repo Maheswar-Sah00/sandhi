@@ -2,24 +2,30 @@
 import json,io
 from pathlib import Path
 import streamlit as st
-from evaluate import predict
+from verify import infer,live_scan
 from review import releasable,prioritize
 from PIL import Image
-from collect import PROMPT
-st.set_page_config(page_title='Seam | Patram 1.5',layout='wide')
+from bundle import records
+st.set_page_config(page_title='Sandhi | Patram 1.5',layout='wide')
+st.markdown('**SANDHI  /  सन्धि**  ·  Document review')
 st.title('Which pages belong together?')
-st.caption('SEAM    /    PATRAM 1.5    /    ZERO SILENT ERRORS')
-mode=st.sidebar.radio('Reader',['Recorded API pilot','Local open weights','BharatGen API'])
-cut=st.sidebar.slider('Minimum evidence grade',1,4,3)
+images=[]
+st.caption('Patram 1.5 reads each page and compares its neighbours. Only settled records are included in the export.')
+mode=st.sidebar.radio('Reader',['Recorded API run','Local open weights','BharatGen API'])
+cut=st.sidebar.slider('Minimum evidence grade',2,5,4)
 st.sidebar.caption('Grades are ordinal. A 4 is not a guarantee. Unresolved records stay on hold.')
-if mode=='Recorded API pilot':
-    data=json.loads(Path('evidence/observations.json').read_text())
-    item=st.selectbox('Recorded packet',range(len(data)),index=24,format_func=lambda i:data[i]['group']+' / '+data[i]['key'])
-    raw=[p['raw'] for p in data[item]['pages']]
+if mode=='Recorded API run':
+    dataset=st.sidebar.radio('Evaluation',['Nutrient and synthetic','OpenPSS SHORT'])
+    data=json.loads(Path('sandhi-evidence.json' if dataset.startswith('Nutrient') else 'external.json').read_text())
+    if dataset.startswith('Open'):st.warning('These 224 px thumbnails produced unreliable decisions. Inspect every page before relying on them.')
+    item=st.selectbox('Recorded packet',range(len(data)),index=204 if len(data)>200 else 0,format_func=lambda i:data[i]['group']+' / '+data[i]['stream'])
+    rows=data[item]['rows'];r=infer([z['features'] for z in rows],cut);pagecount=len(rows)+1
     st.info('Recorded Patram signals. Identifiers are anonymized within this packet. No API call.')
-    key=str(item)
+    key=dataset+str(item)
+    images=[Image.open(p).convert('RGB') for p in sorted((Path('examples')/data[item]['group']).glob('*.png'))]
+    if not images:st.caption('The public replay retains comparison signals only. Fresh runs display original images.')
 else:
-    st.warning('Only public or synthetic pages with permission. Use numerical filenames in page order. The API option sends each page to BharatGen and consumes credits.')
+    st.warning('Only public or synthetic pages with permission. Use numerical filenames in page order. The API option sends each page and both pair views to BharatGen and consumes credits.')
     files=st.file_uploader('Upload one PDF or a set of page images',type=['png','jpg','jpeg','pdf'],accept_multiple_files=True)
     if mode=='BharatGen API':secret=st.text_input('API key for this session',type='password')
     if not files:st.stop()
@@ -40,35 +46,45 @@ else:
         if mode=='BharatGen API':
             if not secret:st.error('An API key is required.');st.stop()
             from hosted import api
-            reader=lambda im:api(secret,im,PROMPT)
+            reader=lambda im,prompt:api(secret,im,prompt)
         else:
             from weights import load
             reader=st.cache_resource(load)()
-        bar=st.progress(0);answers=[]
-        for i,im in enumerate(images):
-            answers.append(reader(im));bar.progress((i+1)/len(images))
-        st.session_state['last']=(key,answers,images)
-    if st.session_state.get('last',[None])[0]!=key:st.stop()
-    _,raw,images=st.session_state['last']
+        if any(min(im.size)<300 for im in images):
+            st.warning('Low-resolution page detected. Request a clearer scan. The 224 px transfer test had only 17.86% accepted accuracy.')
+        with st.spinner("Reading pages and comparing both views..."):
+            outcome=live_scan(images,reader,cut)
+        st.session_state['last']=(key,cut,outcome,images)
+    if st.session_state.get('last',(None,None))[:2]!=(key,cut):st.stop()
+    _,_,r,images=st.session_state['last'];pagecount=len(images)
     with st.expander('Inspect pages in reading order'):
         for i,im in enumerate(images): st.image(im,caption=f'Page {i+1}',width=460)
-r=predict(raw,cut)
 ed=[int(x['answer']=='new') if x['status']=='accept' else None for x in r['answers']]
 if st.session_state.get('packet')!=(key,cut):st.session_state.update(packet=(key,cut),review={})
 for i,v in st.session_state.review.items():ed[i]=v
 spans=releasable(ed);q=prioritize(ed)
 a,b,c=st.columns(3)
-a.metric('Scanned pages',len(raw));b.metric('Settled records',len(spans));c.metric('Unresolved decisions',len(q))
+a.metric('Scanned pages',pagecount);b.metric('Settled records',len(spans));c.metric('Unresolved decisions',len(q))
 st.subheader('Ready for release')
-st.write('  ·  '.join(f'Pages {l}–{h}' if l!=h else f'Page {l}' for l,h in spans) or 'No complete records yet')
+st.write('  -  '.join(f'Pages {l}–{h}' if l!=h else f'Page {l}' for l,h in spans) or 'No complete records yet')
 st.caption('A wrong accepted boundary can still cause an incorrect release.')
 if q:
     head=q[0];i=head['before_page']-2
     st.subheader(f'Does page {i+2} begin a new document?')
     st.write(f"Resolving this gap settles at least {head['minimum']} additional pages.")
+    if images:
+        for col,j in zip(st.columns(2),[i,i+1]):col.image(images[j],caption=f'Page {j+1}',width='stretch')
     for col,v,t in zip(st.columns(2),[1,0],['New document','Continuation']):
         if col.button(t):st.session_state.review[i]=v;st.rerun()
 if st.button('Reset manual answers'):st.session_state.review={};st.rerun()
+if images and spans:
+    st.download_button('Export settled records and audit',records(images,spans,r,st.session_state.review),'sandhi-records.zip')
 st.subheader('Original automatic decisions')
 st.dataframe(r['answers'],hide_index=True,width='stretch')
-st.download_button('Download audit JSON',json.dumps(dict(automatic=r,manual_before_page={i+2:v for i,v in st.session_state.review.items()},settled=spans),indent=2),'seam.json')
+st.download_button('Download audit JSON',json.dumps(dict(automatic=r,manual_before_page={i+2:v for i,v in st.session_state.review.items()},settled=spans),indent=2),'sandhi.json')
+
+if mode=='Recorded API run':
+    with st.expander('Gold labels and evaluation errors'):
+        for j,(a,z) in enumerate(zip(r['answers'],rows),2):
+            gold='new' if z['truth'] else 'continue'
+            st.write(f"Before page {j} - expected {gold} - {a['status']} - {a['answer']}")

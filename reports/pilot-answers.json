@@ -1,0 +1,1356 @@
+[
+ {
+  "stream": "00a8b08cd6d5",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   }
+  ],
+  "released": [],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "016aea9f67ed",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Page shape changed and horizontal pair indicated split",
+    "expected": "continue"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "continue"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "continue"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ]
+  ],
+  "questions": []
+ },
+ {
+  "stream": "02381d6f693f",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Page shape changed and horizontal pair indicated split",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 3,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "042a24295fd2",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Page shape changed and horizontal pair indicated split",
+    "expected": "new"
+   },
+   {
+    "before_page": 7,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 8,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 5,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "04b027ba47ca",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Page shape changed and horizontal pair indicated split",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "new"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   },
+   {
+    "before_page": 6,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "05c5b1f36d9e",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "continue",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "pair agreement",
+    "expected": "continue"
+   },
+   {
+    "before_page": 5,
+    "answer": "continue",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "pair agreement",
+    "expected": "continue"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 7,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "language shift plus split vote",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 7,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 5,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "07a7e7a42e82",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 2,
+    "reason": "single side-by-side reading",
+    "expected": "continue"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "continue"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "continue"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "language shift plus split vote",
+    "expected": "new"
+   }
+  ],
+  "released": [],
+  "questions": [
+   {
+    "before_page": 6,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   },
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "0a468b57c31b",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    3,
+    3
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "0ae2d287971d",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "questions": []
+ },
+ {
+  "stream": "0d1dc74a2630",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "questions": []
+ },
+ {
+  "stream": "0e3a00ad9c03",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "language shift plus split vote",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "language shift plus split vote",
+    "expected": "continue"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "new"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 2,
+    "reason": "single side-by-side reading",
+    "expected": "continue"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 6,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "0f76975aeb8f",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 3,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "0ffa62d665f3",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "continue"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 3,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "11325abf279b",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "continue"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Printed page reset with explicit totals and split cue",
+    "expected": "continue"
+   }
+  ],
+  "released": [
+   [
+    4,
+    4
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "13890182493c",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 3,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "15c969191152",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "continue",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Consecutive page numbers and compatible geometry",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   }
+  ],
+  "released": [],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 5,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "16966c267614",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "continue",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "pair agreement",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    3,
+    3
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "171eb08ca135",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "continue"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "continue"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 5,
+    "answer": "continue",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "pair agreement",
+    "expected": "continue"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    6,
+    6
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 5,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   },
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "174d5388ea05",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   },
+   {
+    "before_page": 7,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "discontinuous page numbers",
+    "expected": "new"
+   }
+  ],
+  "released": [],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 7,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   },
+   {
+    "before_page": 5,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   },
+   {
+    "before_page": 6,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "181803870781",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "language shift plus split vote",
+    "expected": "continue"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "language shift plus split vote",
+    "expected": "new"
+   }
+  ],
+  "released": [],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "19f118c46687",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 4,
+    "reason": "Both pair readings indicate a split",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    3,
+    3
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   }
+  ]
+ },
+ {
+  "stream": "1af8f30d910d",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   }
+  ],
+  "released": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "questions": []
+ },
+ {
+  "stream": "1b9110ed64d9",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   }
+  ],
+  "released": [],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 4,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 3,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   }
+  ]
+ },
+ {
+  "stream": "1bb78aa6b7a9",
+  "group": "dev",
+  "answers": [
+   {
+    "before_page": 2,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "new"
+   },
+   {
+    "before_page": 3,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 4,
+    "answer": "new",
+    "status": "accept",
+    "strength": 5,
+    "reason": "Page shape changed with multiple split cues",
+    "expected": "new"
+   },
+   {
+    "before_page": 5,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 2,
+    "reason": "single side-by-side reading",
+    "expected": "new"
+   },
+   {
+    "before_page": 6,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 2,
+    "reason": "single side-by-side reading",
+    "expected": "continue"
+   },
+   {
+    "before_page": 7,
+    "answer": "new",
+    "status": "send for review",
+    "strength": 3,
+    "reason": "subject and format changed",
+    "expected": "continue"
+   }
+  ],
+  "released": [
+   [
+    3,
+    3
+   ]
+  ],
+  "questions": [
+   {
+    "before_page": 2,
+    "join_gain": 2,
+    "split_gain": 2,
+    "minimum": 2
+   },
+   {
+    "before_page": 5,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 7,
+    "join_gain": 0,
+    "split_gain": 1,
+    "minimum": 0
+   },
+   {
+    "before_page": 6,
+    "join_gain": 0,
+    "split_gain": 0,
+    "minimum": 0
+   }
+  ]
+ }
+]
