@@ -1,0 +1,494 @@
+[
+  {
+    "stream": "s300-0",
+    "group": "clean",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "s300-1",
+    "group": "blur",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "s300-2",
+    "group": "skew",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "s300-3",
+    "group": "photocopy",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "s300-4",
+    "group": "instruction",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 7,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 8,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 9,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 10,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        8,
+        10
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 4,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      }
+    ]
+  },
+  {
+    "stream": "s300-5",
+    "group": "missing_id",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "s300-6",
+    "group": "same_vendor",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "s300-7",
+    "group": "handwritten_digits",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Matching reference",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 7,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 8,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 8,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      }
+    ]
+  }
+]
