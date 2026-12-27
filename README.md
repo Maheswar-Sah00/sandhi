@@ -4,6 +4,25 @@
 
 When several documents arrive as one scan, a single wrong join can put a page into the wrong record. Seam uses Patram to read each image, compares adjacent records and withholds every document whose boundaries depend on an unresolved answer. The queue ranks the next question by how many pages resolving it could free in the worse of its two outcomes.
 
+## Try the recorded pilot
+
+[Two-page report](Seam-Report.pdf) · [84-second silent demo](Seam-Demo.mp4)
+
+    python evaluate.py evidence
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py --server.address localhost
+
+The replay scores anonymous signals offline. The app also accepts ordered PDF or image uploads via the BharatGen API and local GPU reader. For local weights install gpu.txt too. Use only permitted public or synthetic data.
+
+| Hosted pilot | Correct / accepted | Coverage | Sent to review | Abstained |
+|---|---:|---:|---:|---:|
+| Public | 25 / 29 | 33.33% | 60.92% | 5.75% |
+| Stress | 33 / 33 | 86.84% | 13.16% | 0% |
+
+The default still made four public errors. The public subset contains 68 splits among 87 gaps, so always splitting would get 78.16% at full coverage. Direct start labels are a weak comparator. Extra context increased precision here at substantial cost in automation. The synthetic results do not establish general reliability.
+
+Evidence is the hosted pilot only. Run python export.py weights-run weights-evidence after a complete GPU evaluation. The exporter strips headings, substitutes per-stream IDs and checks all five scoring policies against the raw observations before writing the replay.
+
 ## Run
 
 Use Python 3.11+ with a CUDA build of PyTorch and matching torchvision. On a Colab T4 or Kaggle GPU enable internet, request model access, and supply a read-only HF_TOKEN using the notebook secret manager or a hidden prompt. Never put tokens in source files.
