@@ -1,0 +1,8 @@
+*-run/
+*.parquet
+*.part
+.env*
+__pycache__/
+cache/
+text-proxy/
+.ipynb_checkpoints/
