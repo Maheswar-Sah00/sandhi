@@ -7,6 +7,14 @@ A school receiving office scans a stack of delivery notes. If a page goes into t
 
 [Pair verification notebook](https://colab.research.google.com/github/Maheswar-Sah00/seam-patram/blob/main/Sandhi.ipynb) · [Single-page baseline notebook](https://colab.research.google.com/github/Maheswar-Sah00/seam-patram/blob/main/Seam.ipynb) · [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B)
 
+[Two-page report](Sandhi-Report.pdf) | [86-second demo](Sandhi-Demo.mp4) | [Offline viewer](https://raw.githubusercontent.com/Maheswar-Sah00/seam-patram/main/Sandhi.html)
+
+## Measured open-weight run
+
+We ran Seam.ipynb on a free Colab T4 with Patram 1.5 7B in NF4. On the original 24 Nutrient packets, page checks accepted 29 of 87 boundaries and got 26 right (89.66% accepted accuracy, 33.33% coverage). On school stress cases, 33 of 38 were accepted and all 33 were correct. The sanitized observations are in weights-evidence.
+
+Run `python hybrid.py` to combine the T4 readings with hosted pair checks on those same packets. This accepted 40 of 87 public boundaries with 36 correct (90% accuracy, 45.98% coverage). Sandhi.ipynb is an untested open-weight port of pair verification. The full 200-packet experiment used the hosted API. Files named Seam-Report and Seam-Demo cover the earlier pilot.
+
 ## One-command evaluation
 
 From this repository on Python 3.11+ run the following offline. The replay uses saved model decisions and redacted comparisons. It never uses gold labels to choose answers.

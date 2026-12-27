@@ -1,0 +1,1425 @@
+[
+  {
+    "stream": "00a8b08cd6d5",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "016aea9f67ed",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "02381d6f693f",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "042a24295fd2",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Patram identified a first page",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 7,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 8,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        5,
+        5
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      },
+      {
+        "before_page": 4,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      },
+      {
+        "before_page": 7,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 8,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "04b027ba47ca",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "05c5b1f36d9e",
+    "group": "public",
+    "incorrect_releases": [
+      [
+        5,
+        5
+      ]
+    ],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "continue"
+      },
+      {
+        "before_page": 6,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Patram identified a first page",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 7,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 4,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      },
+      {
+        "before_page": 7,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      }
+    ]
+  },
+  {
+    "stream": "07a7e7a42e82",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "0a468b57c31b",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "0ae2d287971d",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "0d1dc74a2630",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "0e3a00ad9c03",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "0f76975aeb8f",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        3,
+        3
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      }
+    ]
+  },
+  {
+    "stream": "0ffa62d665f3",
+    "group": "public",
+    "incorrect_releases": [
+      [
+        3,
+        3
+      ]
+    ],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        3,
+        3
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      }
+    ]
+  },
+  {
+    "stream": "11325abf279b",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Page reset or preceding document finished",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "13890182493c",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "15c969191152",
+    "group": "public",
+    "incorrect_releases": [
+      [
+        2,
+        3
+      ]
+    ],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "accept",
+        "reason": "Consecutive printed pages",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "16966c267614",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "171eb08ca135",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "continue"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "174d5388ea05",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Pagination restarted or reversed",
+        "strength": 3,
+        "expected": "new"
+      },
+      {
+        "before_page": 7,
+        "answer": "new",
+        "status": "send for review",
+        "reason": "Possible missing page or new excerpt",
+        "strength": 1,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 7,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "181803870781",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "19f118c46687",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "new",
+        "status": "accept",
+        "reason": "Different document references",
+        "strength": 4,
+        "expected": "new"
+      }
+    ],
+    "released": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "questions": []
+  },
+  {
+    "stream": "1af8f30d910d",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "1b9110ed64d9",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "1bb78aa6b7a9",
+    "group": "public",
+    "incorrect_releases": [],
+    "answers": [
+      {
+        "before_page": 2,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 3,
+        "answer": null,
+        "status": "abstain",
+        "reason": "No boundary evidence",
+        "strength": 0,
+        "expected": "new"
+      },
+      {
+        "before_page": 4,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 5,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "new"
+      },
+      {
+        "before_page": 6,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      },
+      {
+        "before_page": 7,
+        "answer": "continue",
+        "status": "send for review",
+        "reason": "Only continuation cue",
+        "strength": 2,
+        "expected": "continue"
+      }
+    ],
+    "released": [],
+    "questions": [
+      {
+        "before_page": 2,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 7,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 5,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  }
+]
