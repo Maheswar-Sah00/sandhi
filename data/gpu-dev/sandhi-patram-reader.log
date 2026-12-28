@@ -1,0 +1,68 @@
+[{"stream_name":"stderr","time":1.282639397,"data":"Cloning into '/tmp/sandhi'...\n"}
+,{"stream_name":"stderr","time":3.884346644,"data":"Note: switching to '8e58aa56c0576ad3dcedfa124a6413f140b24498'.\n"}
+,{"stream_name":"stderr","time":3.884376944,"data":"\n"}
+,{"stream_name":"stderr","time":3.884380661,"data":"You are in 'detached HEAD' state. You can look around, make experimental\n"}
+,{"stream_name":"stderr","time":3.884383636,"data":"changes and commit them, and you can discard any commits you make in this\n"}
+,{"stream_name":"stderr","time":3.884386472,"data":"state without impacting any branches by switching back to a branch.\n"}
+,{"stream_name":"stderr","time":3.884389172,"data":"\n"}
+,{"stream_name":"stderr","time":3.884391621,"data":"If you want to create a new branch to retain commits you create, you may\n"}
+,{"stream_name":"stderr","time":3.8843943,"data":"do so (now or later) by using -c with the switch command. Example:\n"}
+,{"stream_name":"stderr","time":3.884397001,"data":"\n"}
+,{"stream_name":"stderr","time":3.884399515,"data":"  git switch -c \u003cnew-branch-name\u003e\n"}
+,{"stream_name":"stderr","time":3.884402595,"data":"\n"}
+,{"stream_name":"stderr","time":3.884406309,"data":"Or undo this operation with:\n"}
+,{"stream_name":"stderr","time":3.884426494,"data":"\n"}
+,{"stream_name":"stderr","time":3.884431335,"data":"  git switch -\n"}
+,{"stream_name":"stderr","time":3.884435775,"data":"\n"}
+,{"stream_name":"stderr","time":3.884439912,"data":"Turn off this advice by setting config variable advice.detachedHead to false\n"}
+,{"stream_name":"stderr","time":3.884444823,"data":"\n"}
+,{"stream_name":"stderr","time":23.92424961,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":23.924281622,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":23.924292893,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":23.924296028,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":23.924298887,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":182.724506847,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":182.724541207,"data":"I0000 00:00:1798471398.190244      43 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":192.619942238,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stderr","time":193.393089842,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":218.753004346,"data":"\rLoading checkpoint shards:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  33%|███▎      | 1/3 [00:06\u003c00:12,  6.20s/it]\rLoading checkpoint shards:  67%|██████▋   | 2/3 [00:14\u003c00:07,  7.30s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [00:20\u003c00:00,  6.93s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [00:20\u003c00:00,  6.92s/it]\n"}
+,{"stream_name":"stdout","time":218.904640045,"data":"bharatgenai/Patram1.5-7B 02bef1fe7f87ee19288aacca852a7314567e3d96 {'gpu': 'Tesla T4', 'torch': '2.11.0+cu130', 'transformers': '4.57.6', 'precision': 'torch.bfloat16', 'quantization': 'nf4'}\n"}
+,{"stream_name":"stderr","time":219.14000682,"data":"The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.\n"}
+,{"stream_name":"stdout","time":265.204657915,"data":"1 c7d2dc7fe22b2a5bd7ce 46.2985 seconds json\n"}
+,{"stream_name":"stdout","time":310.205206603,"data":"2 248f1616f914f6cb10fe 44.965 seconds json\n"}
+,{"stream_name":"stdout","time":355.325733987,"data":"3 f038abd5f307e68a4bb2 45.0883 seconds json\n"}
+,{"stream_name":"stdout","time":401.078104127,"data":"4 c7524cf6e0da4490dcc9 45.7281 seconds json\n"}
+,{"stream_name":"stdout","time":446.73588857,"data":"5 4834fedff440883f2f6c 45.6281 seconds json\n"}
+,{"stream_name":"stdout","time":492.558317202,"data":"6 cf1c25b89fbac875aace 45.798 seconds json\n"}
+,{"stream_name":"stdout","time":537.698400006,"data":"7 103905cbe96f5650bc91 45.1112 seconds json\n"}
+,{"stream_name":"stdout","time":583.245344304,"data":"8 4d28d054c0afa34ca89d 45.5224 seconds json\n"}
+,{"stream_name":"stdout","time":628.295767428,"data":"9 08b409e2b8e6596e6a63 45.0219 seconds json\n"}
+,{"stream_name":"stdout","time":673.370283815,"data":"10 cee0fa28a7e5e0cadd6d 45.0493 seconds json\n"}
+,{"stream_name":"stdout","time":718.856486076,"data":"11 4013dd4b930316f76ae3 45.458 seconds json\n"}
+,{"stream_name":"stdout","time":764.372609087,"data":"12 34d00255afb74ce3737f 45.4922 seconds json\n"}
+,{"stream_name":"stdout","time":849.637661725,"data":"13 50862dac2b27b2cb6908 85.1839 seconds json\n"}
+,{"stream_name":"stdout","time":890.789694606,"data":"14 27ed4c23bec0ca1163fe 41.126 seconds json\n"}
+,{"stream_name":"stdout","time":932.426925008,"data":"15 adb5897db662ebb473e9 41.6134 seconds json\n"}
+,{"stream_name":"stdout","time":978.486239696,"data":"16 456ad5bcf7fcfdda074e 46.0341 seconds json\n"}
+,{"stream_name":"stdout","time":1019.210503658,"data":"17 4208aed1dca310379686 40.6995 seconds json\n"}
+,{"stream_name":"stdout","time":1059.909214012,"data":"18 d1c85f23283fafeceb3d 40.6738 seconds json\n"}
+,{"stream_name":"stdout","time":1105.478376318,"data":"19 69fff34a81f7ffe13d45 45.538 seconds json\n"}
+,{"stream_name":"stdout","time":1149.212532318,"data":"20 f6bd966acfaeb0fd5ad5 43.7039 seconds json\n"}
+,{"stream_name":"stdout","time":1193.399427012,"data":"21 9bd33ce59e6ab68a0ea2 44.1574 seconds json\n"}
+,{"stream_name":"stdout","time":1237.924916445,"data":"22 b085ad7c8382c3b3856a 44.4951 seconds json\n"}
+,{"stream_name":"stdout","time":1283.103441826,"data":"23 9931f8c4788697e8cd77 45.1487 seconds json\n"}
+,{"stream_name":"stdout","time":1320.986304962,"data":"24 2aa7b8cf1bb96de4821e 37.85 seconds json\n"}
+,{"stream_name":"stdout","time":1366.972166825,"data":"25 1c7c2602e0960cb3a48d 45.9533 seconds json\n"}
+,{"stream_name":"stdout","time":1412.337847827,"data":"26 78e47007e2ced7433914 45.3408 seconds json\n"}
+,{"stream_name":"stdout","time":1496.071759863,"data":"27 11edc8f7bc825bf8ac29 83.6638 seconds json\n"}
+,{"stream_name":"stdout","time":1580.05744666,"data":"28 f7eaf8a43b649a844c2a 83.9075 seconds json\n"}
+,{"stream_name":"stdout","time":1662.640234559,"data":"29 369d6397538363600fc8 82.5082 seconds json\n"}
+,{"stream_name":"stdout","time":1741.668113183,"data":"30 01e2e83db61556d529f6 78.947 seconds json\n"}
+,{"stream_name":"stdout","time":1747.007137605,"data":"Completed open-weight development check 30\n"}
+,{"stream_name":"stderr","time":1749.23135144,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1749.231379211,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1749.511062857,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1749.511088577,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1750.390467627,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1750.971314285,"data":"[NbConvertApp] Writing 280284 bytes to __results__.html\n"}
+]

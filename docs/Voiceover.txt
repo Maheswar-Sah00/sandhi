@@ -39,3 +39,5 @@
 02:18   Patram copied the file number. The right digits were on the page, next to a different label.
 
 02:26   Next, I’d verify the number together with its label. You can replay these decisions and inspect every error.
+
+02:34   On a separate Kaggle T4 run, we used Patram 1.5 open weights on 30 development pages. 13 of 13 accepted decisions were right. We sent 12 of 25 to review. Coverage was 52%. The table above uses hosted Patram on held-out pages.

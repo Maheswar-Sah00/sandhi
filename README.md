@@ -40,3 +40,8 @@ Every break inside and around a record must be settled. Missing or conflicting f
 
 The SAMPLE forms use invented data. GST is a custom grouping of published documents. OpenPSS is a small slice of a Dutch benchmark. No real customer files or handwriting-specific evaluation were used.
 
+
+
+## Separate open-weight check
+
+On a separate Kaggle T4 run, we used Patram 1.5 open weights on 30 development pages. 13 of 13 accepted decisions were right. We sent 12 of 25 to review. Coverage was 52%. The table above uses hosted Patram on held-out pages. [Read the saved answers](data/gpu-dev/dev-open.jsonl) · [See the scores](data/gpu-dev/results/summary.json)

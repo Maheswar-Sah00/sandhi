@@ -20,3 +20,8 @@
 Tests run with python -m unittest redteam.test_isolation tests.test_image_engine eval.test_eval after installing requirements.txt. The clean replay needs only Python. This is a research prototype. A person should check fields, records with multiple holders, and unsupported layouts before filing.
 See the [supplementary Hindi-English development check](results/bilingual-dev/summary.json) for the bilingual examples. It was run after the holdouts and is separate from the frozen table.
 
+
+
+## Separate open-weight check
+
+On a separate Kaggle T4 run, we used Patram 1.5 open weights on 30 development pages. 13 of 13 accepted decisions were right. We sent 12 of 25 to review. Coverage was 52%. The table above uses hosted Patram on held-out pages. [Read the saved answers](data/gpu-dev/dev-open.jsonl) · [See the scores](data/gpu-dev/results/summary.json)
