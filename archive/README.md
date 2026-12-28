@@ -1,3 +1,5 @@
+> **Historical only | Dutch OpenPSS 224x224 and OCR-text experiments.** Keep the OCR sidecar and learned classifier out of Track 3. The separate frozen image-only OpenPSS benchmark remains in results/openpss.
+
 # Sandhi  /  सन्धि
 **Track 3 · Document splitting · Real archive edition**
 
