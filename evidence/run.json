@@ -1,6 +1,0 @@
-{
-  "backend": "BharatGen hosted API",
-  "model": "patram1.5-7B",
-  "max_tokens": 100,
-  "temperature": 0
-}

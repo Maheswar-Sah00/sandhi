@@ -1,9 +1,5 @@
-*-run/
+__pycache__/
 *.parquet
 *.part
+records/
 .env*
-__pycache__/
-cache/
-text-proxy/
-.ipynb_checkpoints/
-private-*/
