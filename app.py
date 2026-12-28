@@ -12,14 +12,22 @@ st.title('Which pages belong together?')
 images=[]
 st.caption('Patram 1.5 reads each page and compares its neighbours. Only settled records are included in the export.')
 mode=st.sidebar.radio('Reader',['Recorded API run','Local open weights','BharatGen API'])
-cut=st.sidebar.slider('Minimum evidence grade',2,5,4)
-st.sidebar.caption('Grades are ordinal. A 4 is not a guarantee. Unresolved records stay on hold.')
+policy=st.sidebar.radio('Verification',['V2','V2 strict','Original'])
+cut=st.sidebar.slider('Minimum evidence grade',2,5,4) if policy=='Original' else policy
+school=False
+st.sidebar.caption('V2 combines Patram with layout checks. On thumbnails opposite votes leave decisions to layout alone. Scores are uncalibrated.')
 if mode=='Recorded API run':
-    dataset=st.sidebar.radio('Evaluation',['Nutrient and synthetic','OpenPSS SHORT'])
-    data=json.loads(Path('sandhi-evidence.json' if dataset.startswith('Nutrient') else 'external.json').read_text())
+    dataset=st.sidebar.radio('Evaluation',['Nutrient and synthetic','OpenPSS SHORT','OpenPSS fresh'])
+    data=json.loads(Path('sandhi-evidence.json' if dataset.startswith('Nutrient') else 'fresh.json' if dataset.endswith('fresh') else 'external.json').read_text())
     if dataset.startswith('Open'):st.warning('These 224 px thumbnails produced unreliable decisions. Inspect every page before relying on them.')
     item=st.selectbox('Recorded packet',range(len(data)),index=204 if len(data)>200 else 0,format_func=lambda i:data[i]['group']+' / '+data[i]['stream'])
-    rows=data[item]['rows'];r=infer([z['features'] for z in rows],cut);pagecount=len(rows)+1
+    rows=data[item]['rows'];r=infer([z['features'] for z in rows],cut) if isinstance(cut,int) else None;pagecount=len(rows)+1
+    if policy!='Original':
+        tag=('public' if item<200 else 'school') if dataset.startswith('Nutrient') else ('fresh' if dataset.endswith('fresh') else 'external')
+        if policy=='V2 strict' and tag!='school':tag='strict' if tag=='public' else tag+'-strict'
+        r=json.loads(Path('reports/v2-'+tag+'.json').read_text())[item-200 if tag=='school' else item]
+        for a in r['answers']:a.pop('expected',None)
+        if tag=='school':st.caption('Delivery note mode uses the same heading checks at both settings.')
     st.info('Recorded Patram signals. Identifiers are anonymized within this packet. No API call.')
     key=dataset+str(item)
     images=[Image.open(p).convert('RGB') for p in sorted((Path('examples')/data[item]['group']).glob('*.png'))]
@@ -31,7 +39,8 @@ else:
     if not files:st.stop()
     import hashlib
     files=sorted(files,key=lambda f:f.name)
-    key=mode+''.join(hashlib.sha256(f.getvalue()).hexdigest() for f in files)
+    if policy!='Original':school=st.checkbox('School delivery notes only (extra heading reads, same checks at both levels)')
+    key=mode+str(school)+''.join(hashlib.sha256(f.getvalue()).hexdigest() for f in files)
     if st.button('Read packet with Patram'):
         images=[]
         for f in files:
@@ -51,9 +60,12 @@ else:
             from weights import load
             reader=st.cache_resource(load)()
         if any(min(im.size)<300 for im in images):
-            st.warning('Low-resolution page detected. Request a clearer scan. The 224 px transfer test had only 17.86% accepted accuracy.')
+            st.warning('Low-resolution page detected. Request a clearer scan. Patram pair votes disagreed on every tested thumbnail.')
         with st.spinner("Reading pages and comparing both views..."):
-            outcome=live_scan(images,reader,cut)
+            if policy=='Original':outcome=live_scan(images,reader,cut)
+            else:
+                from corroborate import live
+                outcome=live(images,reader,school,policy=='V2 strict')
         st.session_state['last']=(key,cut,outcome,images)
     if st.session_state.get('last',(None,None))[:2]!=(key,cut):st.stop()
     _,_,r,images=st.session_state['last'];pagecount=len(images)

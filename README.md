@@ -7,7 +7,29 @@ A school receiving office scans a stack of delivery notes. If a page goes into t
 
 [Pair verification notebook](https://colab.research.google.com/github/Maheswar-Sah00/seam-patram/blob/main/Sandhi.ipynb) · [Single-page baseline notebook](https://colab.research.google.com/github/Maheswar-Sah00/seam-patram/blob/main/Seam.ipynb) · [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B)
 
-[Two-page report](Sandhi-Report.pdf) | [86-second demo](Sandhi-Demo.mp4) | [Offline viewer](https://raw.githubusercontent.com/Maheswar-Sah00/seam-patram/main/Sandhi.html)
+[Two-page report](Sandhi-Report.pdf) | [86-second demo](Sandhi-Demo.mp4) | [Original policy offline viewer](https://raw.githubusercontent.com/Maheswar-Sah00/seam-patram/main/Sandhi.html)
+
+## V2 results and reproduction
+
+Install requirements.txt and run `python corroborate.py` for CPU replay or `streamlit run app.py` for interactive review. [Counts and errors](reports/v2.json) accompany per-boundary audits in reports/v2-*.json. All V2 results use hosted Patram reads.
+
+| Sample | Correct / accepted | Accepted accuracy | Coverage | Review | Missed / false splits |
+|---|---:|---:|---:|---:|---:|
+| Nutrient our200 | 368 / 377 | 97.61% | 54.32% | 317/694 | 0 / 9 |
+| Nutrient strict | 225 / 227 | 99.12% | 32.71% | 467/694 | 0 / 2 |
+| School heading mode | 34 / 34 | 100% | 89.47% | 4/38 | 0 / 0 |
+| OpenPSS initial | 80 / 80 | 100% | 51.28% | 76/156 | 0 / 0 |
+| OpenPSS fresh | 55 / 59 | 93.22% | 38.31% | 95/154 | 1 / 3 |
+
+Nutrient uses five folds by sorted stream index modulo five. Each fit excludes entire streams with identical page hashes in the validation fold. Extra Trees combines Patram signals with margins, ink density and projection similarities. Strong reference checks can bypass the classifier. Otherwise at least one Patram vote must support the proposal. The score cutoffs are 0.80 and 0.925. These are exploratory results with thresholds chosen after inspection. Scores are uncalibrated.
+
+On 224 px OpenPSS pages both Patram prompts collapsed to opposite constant answers across all 310 gaps. The old verifier trusted inferred page resets, making 22 false splits on the initial sample. V2 suppresses pagination on thumbnails and uses a separate layout classifier. **With opposite votes, the classifier alone determines acceptance.** This measures a fallback, not improved Patram comprehension. Of 112 training streams in [SHORT train shard 0](https://huggingface.co/datasets/nutrientdocs/openpss-mirror/resolve/main/SHORT/train-00000-of-00002.parquet), 25 shared a page with evaluation and were excluded. We also tried a preliminary fit on disjoint later test streams, discarded before final evaluation. The reported model fits only official training data.
+
+The first 20 streams informed the cutoffs (0.90 for continue, 0.65 for split). We froze these for streams 21–40, using up to ten pages each. On fresh pages the original rule got 2/21 right. Always continuing gets 126/154 right at full coverage. V2 correctly auto-splits 4/28 actual splits, misses one and routes 23 to review. Strict mode (0.95 and 0.80) accepts only 27 continuations, all correct. Do not deploy on thumbnails without human review.
+
+School mode is opt-in and uses the original checks plus a cropped Patram heading read on ambiguous boundaries. It assumes the delivery note template. Its small synthetic sample does not establish generalization.
+
+To regenerate visual features, run `python geometry.py public.parquet open.parquet train.parquet`. To repeat additional hosted calls run `python external.py open.parquet --fresh` and `python heading.py` before V2 replay. Use the original policy instructions below for the first sample and Nutrient reads. The offline HTML and notebooks cover earlier experiments.
 
 ## Measured open-weight run
 
@@ -15,7 +37,7 @@ We ran Seam.ipynb on a free Colab T4 with Patram 1.5 7B in NF4. On the original 
 
 Run `python hybrid.py` to combine the T4 readings with hosted pair checks on those same packets. This accepted 40 of 87 public boundaries with 36 correct (90% accuracy, 45.98% coverage). Sandhi.ipynb is an untested open-weight port of pair verification. The full 200-packet experiment used the hosted API. Files named Seam-Report and Seam-Demo cover the earlier pilot.
 
-## One-command evaluation
+## Original policy evaluation
 
 From this repository on Python 3.11+ run the following offline. The replay uses saved model decisions and redacted comparisons. It never uses gold labels to choose answers.
 
