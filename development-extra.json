@@ -1,0 +1,2093 @@
+[
+  {
+    "stream": "d8d9c5015c9ceb952052f29e1a27ed1f_openbaar-te-maken-documenten-deel-1_3",
+    "answers": [
+      {
+        "before_page": 2,
+        "Patram": "CONTINUE",
+        "split_score": 0.09408,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 3,
+        "Patram": "START",
+        "split_score": 0.96314,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 4,
+        "Patram": "CONTINUE",
+        "split_score": 0.80684,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 5,
+        "Patram": "CONTINUE",
+        "split_score": 0.0851,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 6,
+        "Patram": "CONTINUE",
+        "split_score": 0.23246,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 7,
+        "Patram": "START",
+        "split_score": 0.83953,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 8,
+        "Patram": "CONTINUE",
+        "split_score": 0.80389,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 9,
+        "Patram": "CONTINUE",
+        "split_score": 0.0851,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 10,
+        "Patram": "CONTINUE",
+        "split_score": 0.06947,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 11,
+        "Patram": "CONTINUE",
+        "split_score": 0.94008,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 12,
+        "Patram": "CONTINUE",
+        "split_score": 0.92108,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 13,
+        "Patram": "CONTINUE",
+        "split_score": 0.00818,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 14,
+        "Patram": "CONTINUE",
+        "split_score": 0.0181,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 15,
+        "Patram": "CONTINUE",
+        "split_score": 0.03321,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 16,
+        "Patram": "START",
+        "split_score": 0.93354,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 17,
+        "Patram": "CONTINUE",
+        "split_score": 0.90696,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 18,
+        "Patram": "CONTINUE",
+        "split_score": 0.0113,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 19,
+        "Patram": "CONTINUE",
+        "split_score": 0.01776,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 20,
+        "Patram": "CONTINUE",
+        "split_score": 0.06338,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 21,
+        "Patram": "CONTINUE",
+        "split_score": 0.92779,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 22,
+        "Patram": "CONTINUE",
+        "split_score": 0.92536,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 23,
+        "Patram": "CONTINUE",
+        "split_score": 0.01101,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 24,
+        "Patram": "CONTINUE",
+        "split_score": 0.01784,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 25,
+        "Patram": "CONTINUE",
+        "split_score": 0.05057,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 26,
+        "Patram": "START",
+        "split_score": 0.91535,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 27,
+        "Patram": "CONTINUE",
+        "split_score": 0.91957,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 28,
+        "Patram": "CONTINUE",
+        "split_score": 0.02011,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 29,
+        "Patram": "CONTINUE",
+        "split_score": 0.01795,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 30,
+        "Patram": "CONTINUE",
+        "split_score": 0.04773,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 31,
+        "Patram": "START",
+        "split_score": 0.902,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 32,
+        "Patram": "CONTINUE",
+        "split_score": 0.81605,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 33,
+        "Patram": "CONTINUE",
+        "split_score": 0.08296,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 34,
+        "Patram": "CONTINUE",
+        "split_score": 0.1025,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 35,
+        "Patram": "CONTINUE",
+        "split_score": 0.95003,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 36,
+        "Patram": "CONTINUE",
+        "split_score": 0.7518,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 37,
+        "Patram": "CONTINUE",
+        "split_score": 0.07723,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 38,
+        "Patram": "CONTINUE",
+        "split_score": 0.09175,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 39,
+        "Patram": "START",
+        "split_score": 0.90689,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 40,
+        "Patram": "CONTINUE",
+        "split_score": 0.79192,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 41,
+        "Patram": "CONTINUE",
+        "split_score": 0.08296,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 42,
+        "Patram": "CONTINUE",
+        "split_score": 0.09087,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 43,
+        "Patram": "CONTINUE",
+        "split_score": 0.85305,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 44,
+        "Patram": "CONTINUE",
+        "split_score": 0.78109,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 45,
+        "Patram": "CONTINUE",
+        "split_score": 0.08296,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 46,
+        "Patram": "CONTINUE",
+        "split_score": 0.0658,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 47,
+        "Patram": "CONTINUE",
+        "split_score": 0.78994,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 48,
+        "Patram": "CONTINUE",
+        "split_score": 0.13267,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 49,
+        "Patram": "START",
+        "split_score": 0.2833,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 50,
+        "Patram": "CONTINUE",
+        "split_score": 0.1362,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 51,
+        "Patram": "CONTINUE",
+        "split_score": 0.90443,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 52,
+        "Patram": "CONTINUE",
+        "split_score": 0.80006,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 53,
+        "Patram": "CONTINUE",
+        "split_score": 0.2466,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 54,
+        "Patram": "CONTINUE",
+        "split_score": 0.23194,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 55,
+        "Patram": "CONTINUE",
+        "split_score": 0.18388,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 56,
+        "Patram": "CONTINUE",
+        "split_score": 0.8758,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 57,
+        "Patram": "CONTINUE",
+        "split_score": 0.83323,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 58,
+        "Patram": "CONTINUE",
+        "split_score": 0.14545,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 59,
+        "Patram": "CONTINUE",
+        "split_score": 0.28079,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 60,
+        "Patram": "CONTINUE",
+        "split_score": 0.3158,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 61,
+        "Patram": "CONTINUE",
+        "split_score": 0.15877,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 62,
+        "Patram": "CONTINUE",
+        "split_score": 0.1862,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 63,
+        "Patram": "CONTINUE",
+        "split_score": 0.71837,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 64,
+        "Patram": "CONTINUE",
+        "split_score": 0.2135,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 65,
+        "Patram": "CONTINUE",
+        "split_score": 0.11833,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 66,
+        "Patram": "CONTINUE",
+        "split_score": 0.20027,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 67,
+        "Patram": "CONTINUE",
+        "split_score": 0.1998,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 68,
+        "Patram": "CONTINUE",
+        "split_score": 0.15367,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      }
+    ],
+    "released": [
+      [
+        1,
+        2
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        17,
+        20
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        22,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        27,
+        30
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 8,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 32,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 36,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 40,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 66,
+        "join_gain": 0,
+        "split_gain": 3,
+        "minimum": 0
+      },
+      {
+        "before_page": 49,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 54,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 44,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 52,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 57,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 47,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 53,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 59,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 60,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 63,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 64,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "stream_67",
+    "answers": [
+      {
+        "before_page": 2,
+        "Patram": "CONTINUE",
+        "split_score": 0.07092,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 3,
+        "Patram": "CONTINUE",
+        "split_score": 0.04778,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 4,
+        "Patram": "CONTINUE",
+        "split_score": 0.31944,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 5,
+        "Patram": "CONTINUE",
+        "split_score": 0.14523,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 6,
+        "Patram": "CONTINUE",
+        "split_score": 0.25302,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 7,
+        "Patram": "CONTINUE",
+        "split_score": 0.914,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 8,
+        "Patram": "CONTINUE",
+        "split_score": 0.14381,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 9,
+        "Patram": "CONTINUE",
+        "split_score": 0.04045,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 10,
+        "Patram": "CONTINUE",
+        "split_score": 0.66877,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 11,
+        "Patram": "CONTINUE",
+        "split_score": 0.05747,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 12,
+        "Patram": "CONTINUE",
+        "split_score": 0.04336,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 13,
+        "Patram": "CONTINUE",
+        "split_score": 0.50629,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 14,
+        "Patram": "CONTINUE",
+        "split_score": 0.19225,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 15,
+        "Patram": "CONTINUE",
+        "split_score": 0.36081,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 16,
+        "Patram": "CONTINUE",
+        "split_score": 0.12926,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 17,
+        "Patram": "CONTINUE",
+        "split_score": 0.04139,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 18,
+        "Patram": "CONTINUE",
+        "split_score": 0.97731,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 19,
+        "Patram": "CONTINUE",
+        "split_score": 0.91411,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 20,
+        "Patram": "CONTINUE",
+        "split_score": 0.10639,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 21,
+        "Patram": "CONTINUE",
+        "split_score": 0.02827,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 22,
+        "Patram": "CONTINUE",
+        "split_score": 0.9465,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 23,
+        "Patram": "CONTINUE",
+        "split_score": 0.9524,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 24,
+        "Patram": "CONTINUE",
+        "split_score": 0.09723,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 25,
+        "Patram": "CONTINUE",
+        "split_score": 0.90309,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 26,
+        "Patram": "CONTINUE",
+        "split_score": 0.03774,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 27,
+        "Patram": "CONTINUE",
+        "split_score": 0.79612,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 28,
+        "Patram": "CONTINUE",
+        "split_score": 0.89216,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 29,
+        "Patram": "CONTINUE",
+        "split_score": 0.13111,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 30,
+        "Patram": "CONTINUE",
+        "split_score": 0.69809,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 31,
+        "Patram": "CONTINUE",
+        "split_score": 0.04797,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 32,
+        "Patram": "CONTINUE",
+        "split_score": 0.96789,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 33,
+        "Patram": "CONTINUE",
+        "split_score": 0.06535,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 34,
+        "Patram": "CONTINUE",
+        "split_score": 0.99052,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 35,
+        "Patram": "CONTINUE",
+        "split_score": 0.01393,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 36,
+        "Patram": "CONTINUE",
+        "split_score": 0.95478,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 37,
+        "Patram": "CONTINUE",
+        "split_score": 0.90813,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 38,
+        "Patram": "CONTINUE",
+        "split_score": 0.13477,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 39,
+        "Patram": "CONTINUE",
+        "split_score": 0.17774,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 40,
+        "Patram": "CONTINUE",
+        "split_score": 0.80077,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 41,
+        "Patram": "CONTINUE",
+        "split_score": 0.92091,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 42,
+        "Patram": "CONTINUE",
+        "split_score": 0.87867,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 43,
+        "Patram": "CONTINUE",
+        "split_score": 0.39201,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 44,
+        "Patram": "CONTINUE",
+        "split_score": 0.78903,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 45,
+        "Patram": "CONTINUE",
+        "split_score": 0.06433,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 46,
+        "Patram": "CONTINUE",
+        "split_score": 0.95337,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 47,
+        "Patram": "CONTINUE",
+        "split_score": 0.22796,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 48,
+        "Patram": "CONTINUE",
+        "split_score": 0.77712,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 49,
+        "Patram": "CONTINUE",
+        "split_score": 0.62354,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 50,
+        "Patram": "CONTINUE",
+        "split_score": 0.94506,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 51,
+        "Patram": "CONTINUE",
+        "split_score": 0.93541,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 52,
+        "Patram": "CONTINUE",
+        "split_score": 0.57967,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 53,
+        "Patram": "CONTINUE",
+        "split_score": 0.05602,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 54,
+        "Patram": "CONTINUE",
+        "split_score": 0.61405,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 55,
+        "Patram": "CONTINUE",
+        "split_score": 0.50658,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 56,
+        "Patram": "CONTINUE",
+        "split_score": 0.06458,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 57,
+        "Patram": "CONTINUE",
+        "split_score": 0.95179,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 58,
+        "Patram": "CONTINUE",
+        "split_score": 0.14694,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 59,
+        "Patram": "CONTINUE",
+        "split_score": 0.91212,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 60,
+        "Patram": "CONTINUE",
+        "split_score": 0.07334,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 61,
+        "Patram": "CONTINUE",
+        "split_score": 0.98479,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 62,
+        "Patram": "CONTINUE",
+        "split_score": 0.09254,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 63,
+        "Patram": "CONTINUE",
+        "split_score": 0.02353,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 64,
+        "Patram": "CONTINUE",
+        "split_score": 0.54561,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 65,
+        "Patram": "CONTINUE",
+        "split_score": 0.90972,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 66,
+        "Patram": "CONTINUE",
+        "split_score": 0.97178,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 67,
+        "Patram": "CONTINUE",
+        "split_score": 0.92149,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 68,
+        "Patram": "CONTINUE",
+        "split_score": 0.03042,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      }
+    ],
+    "released": [
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        21
+      ],
+      [
+        22,
+        22
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        36,
+        36
+      ],
+      [
+        41,
+        41
+      ],
+      [
+        50,
+        50
+      ],
+      [
+        57,
+        58
+      ],
+      [
+        59,
+        60
+      ],
+      [
+        65,
+        65
+      ],
+      [
+        66,
+        66
+      ],
+      [
+        67,
+        68
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 30,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 40,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 64,
+        "join_gain": 4,
+        "split_gain": 4,
+        "minimum": 4
+      },
+      {
+        "before_page": 27,
+        "join_gain": 3,
+        "split_gain": 3,
+        "minimum": 3
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 3,
+        "minimum": 0
+      },
+      {
+        "before_page": 10,
+        "join_gain": 0,
+        "split_gain": 3,
+        "minimum": 0
+      },
+      {
+        "before_page": 15,
+        "join_gain": 0,
+        "split_gain": 3,
+        "minimum": 0
+      },
+      {
+        "before_page": 44,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 55,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 6,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 43,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 47,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 49,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 52,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 13,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 48,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      },
+      {
+        "before_page": 54,
+        "join_gain": 0,
+        "split_gain": 0,
+        "minimum": 0
+      }
+    ]
+  },
+  {
+    "stream": "b1ab011d8ce964adfb85fd6d445e214b_documenten",
+    "answers": [
+      {
+        "before_page": 2,
+        "Patram": "CONTINUE",
+        "split_score": 0.09458,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 3,
+        "Patram": "CONTINUE",
+        "split_score": 0.67055,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 4,
+        "Patram": "CONTINUE",
+        "split_score": 0.65918,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 5,
+        "Patram": "CONTINUE",
+        "split_score": 0.01155,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 6,
+        "Patram": "START",
+        "split_score": 3e-05,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 7,
+        "Patram": "CONTINUE",
+        "split_score": 0.00191,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 8,
+        "Patram": "CONTINUE",
+        "split_score": 0.00044,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 9,
+        "Patram": "CONTINUE",
+        "split_score": 0.00288,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 10,
+        "Patram": "CONTINUE",
+        "split_score": 0.03155,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 11,
+        "Patram": "CONTINUE",
+        "split_score": 0.19309,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 12,
+        "Patram": "CONTINUE",
+        "split_score": 0.0434,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 13,
+        "Patram": "START",
+        "split_score": 0.0029,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 14,
+        "Patram": "CONTINUE",
+        "split_score": 0.95148,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 15,
+        "Patram": "CONTINUE",
+        "split_score": 0.07431,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 16,
+        "Patram": "CONTINUE",
+        "split_score": 0.95547,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 17,
+        "Patram": "CONTINUE",
+        "split_score": 0.13762,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 18,
+        "Patram": "CONTINUE",
+        "split_score": 0.92762,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 19,
+        "Patram": "CONTINUE",
+        "split_score": 0.90819,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 20,
+        "Patram": "CONTINUE",
+        "split_score": 0.89638,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 21,
+        "Patram": "CONTINUE",
+        "split_score": 0.37129,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 22,
+        "Patram": "CONTINUE",
+        "split_score": 0.9441,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 23,
+        "Patram": "CONTINUE",
+        "split_score": 0.06021,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 24,
+        "Patram": "CONTINUE",
+        "split_score": 0.62134,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 25,
+        "Patram": "CONTINUE",
+        "split_score": 0.78394,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 26,
+        "Patram": "CONTINUE",
+        "split_score": 0.91747,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 27,
+        "Patram": "CONTINUE",
+        "split_score": 0.90501,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 28,
+        "Patram": "CONTINUE",
+        "split_score": 0.83411,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 29,
+        "Patram": "CONTINUE",
+        "split_score": 0.38634,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 30,
+        "Patram": "CONTINUE",
+        "split_score": 0.93427,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 31,
+        "Patram": "START",
+        "split_score": 0.02557,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 32,
+        "Patram": "CONTINUE",
+        "split_score": 0.99001,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 33,
+        "Patram": "CONTINUE",
+        "split_score": 0.7001,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 34,
+        "Patram": "CONTINUE",
+        "split_score": 0.70442,
+        "answer": null,
+        "status": "send for review",
+        "source": "unresolved"
+      },
+      {
+        "before_page": 35,
+        "Patram": "CONTINUE",
+        "split_score": 0.11221,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 36,
+        "Patram": "CONTINUE",
+        "split_score": 0.94827,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 37,
+        "Patram": "CONTINUE",
+        "split_score": 0.34416,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 38,
+        "Patram": "CONTINUE",
+        "split_score": 0.24596,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 39,
+        "Patram": "CONTINUE",
+        "split_score": 0.94824,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 40,
+        "Patram": "CONTINUE",
+        "split_score": 0.15004,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 41,
+        "Patram": "CONTINUE",
+        "split_score": 0.24666,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 42,
+        "Patram": "CONTINUE",
+        "split_score": 0.94109,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 43,
+        "Patram": "CONTINUE",
+        "split_score": 0.11382,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 44,
+        "Patram": "CONTINUE",
+        "split_score": 0.97474,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 45,
+        "Patram": "CONTINUE",
+        "split_score": 0.14778,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 46,
+        "Patram": "CONTINUE",
+        "split_score": 0.21184,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 47,
+        "Patram": "CONTINUE",
+        "split_score": 0.96324,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 48,
+        "Patram": "CONTINUE",
+        "split_score": 0.0481,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 49,
+        "Patram": "CONTINUE",
+        "split_score": 0.04148,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 50,
+        "Patram": "CONTINUE",
+        "split_score": 0.31017,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 51,
+        "Patram": "CONTINUE",
+        "split_score": 0.13819,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 52,
+        "Patram": "CONTINUE",
+        "split_score": 0.29353,
+        "answer": null,
+        "status": "send for review",
+        "source": "agreement"
+      },
+      {
+        "before_page": 53,
+        "Patram": "CONTINUE",
+        "split_score": 0.96172,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 54,
+        "Patram": "CONTINUE",
+        "split_score": 0.13609,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 55,
+        "Patram": "CONTINUE",
+        "split_score": 0.98109,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 56,
+        "Patram": "CONTINUE",
+        "split_score": 0.10027,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 57,
+        "Patram": "CONTINUE",
+        "split_score": 0.10083,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 58,
+        "Patram": "CONTINUE",
+        "split_score": 0.99323,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 59,
+        "Patram": "CONTINUE",
+        "split_score": 0.95134,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 60,
+        "Patram": "CONTINUE",
+        "split_score": 0.08784,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 61,
+        "Patram": "CONTINUE",
+        "split_score": 0.18963,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 62,
+        "Patram": "CONTINUE",
+        "split_score": 0.02015,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 63,
+        "Patram": "CONTINUE",
+        "split_score": 0.94733,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 64,
+        "Patram": "CONTINUE",
+        "split_score": 0.92754,
+        "answer": "START",
+        "status": "accept",
+        "source": "OCR override"
+      },
+      {
+        "before_page": 65,
+        "Patram": "CONTINUE",
+        "split_score": 0.123,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 66,
+        "Patram": "CONTINUE",
+        "split_score": 0.12355,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 67,
+        "Patram": "CONTINUE",
+        "split_score": 0.10972,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 68,
+        "Patram": "CONTINUE",
+        "split_score": 0.05445,
+        "answer": "CONTINUE",
+        "status": "accept",
+        "source": "agreement"
+      },
+      {
+        "before_page": 69,
+        "Patram": "START",
+        "split_score": 0.98759,
+        "answer": "START",
+        "status": "accept",
+        "source": "agreement"
+      }
+    ],
+    "released": [
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        19,
+        19
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        57
+      ],
+      [
+        58,
+        58
+      ],
+      [
+        59,
+        62
+      ],
+      [
+        63,
+        63
+      ],
+      [
+        64,
+        68
+      ],
+      [
+        69,
+        69
+      ]
+    ],
+    "questions": [
+      {
+        "before_page": 41,
+        "join_gain": 3,
+        "split_gain": 3,
+        "minimum": 3
+      },
+      {
+        "before_page": 46,
+        "join_gain": 3,
+        "split_gain": 3,
+        "minimum": 3
+      },
+      {
+        "before_page": 21,
+        "join_gain": 2,
+        "split_gain": 2,
+        "minimum": 2
+      },
+      {
+        "before_page": 4,
+        "join_gain": 0,
+        "split_gain": 10,
+        "minimum": 0
+      },
+      {
+        "before_page": 50,
+        "join_gain": 0,
+        "split_gain": 3,
+        "minimum": 0
+      },
+      {
+        "before_page": 3,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 24,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 34,
+        "join_gain": 0,
+        "split_gain": 2,
+        "minimum": 0
+      },
+      {
+        "before_page": 25,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 28,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 29,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 33,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 37,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 38,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      },
+      {
+        "before_page": 52,
+        "join_gain": 0,
+        "split_gain": 1,
+        "minimum": 0
+      }
+    ]
+  }
+]

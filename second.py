@@ -1,6 +1,6 @@
 """Second Patram read of the original image, with the source OCR as data."""
 from read import *
-from ocr import loadtext
+from expanded import loadtext
 from hosted import api
 import threading,time,getpass
 from concurrent.futures import ThreadPoolExecutor
