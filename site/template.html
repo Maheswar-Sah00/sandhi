@@ -21,12 +21,20 @@ footer{margin-top:14px}summary{cursor:pointer;font-weight:800}details{margin-top
 table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;border-bottom:1px solid #ddd;padding:10px 7px;vertical-align:top}#warn{color:#932f13;font-weight:bold}
 dialog{width:min(98vw,1200px);max-height:96vh;padding:0;border:0;border-radius:10px}dialog img{max-height:none;cursor:zoom-out}dialog button{position:sticky;top:12px;float:right;margin:8px}dialog::backdrop{background:#101536ce}
 @media(max-width:840px){main{grid-template-columns:1fr}body{padding:8px}.stats div{padding:10px}header{padding:20px;align-items:start;flex-direction:column}header:before{opacity:.25}.stats{gap:6px}small{font-size:10px}}
+
+#ingest{display:flex;align-items:center;gap:16px;margin:14px 0;flex-wrap:wrap}
+#ingest a{color:#3235ad;font-weight:700} #result{font-weight:650}
+#direct{background:#eeefff;color:#303592;padding:9px 12px;border-radius:9px;font-weight:750}
+#paper img{transition:box-shadow .24s}#paper img:hover{box-shadow:0 8px 24px #4c46c532}
+#reason{font-weight:700} #cue{color:#404062} .panel{min-width:0}
+@media(min-width:900px){header{padding:16px 30px}h1{font-size:34px}.stats div{padding:10px 18px}blockquote{font-size:14px;margin:9px 0 14px}}
 </style></head>
 <body><header><div><small>BharatGen &nbsp; / &nbsp; Patram 1.5</small><h1><i>//</i> Sandhi</h1><span id="source"></span></div><select id="pack" aria-label="Packet"></select></header>
+<div id="ingest"><button class="primary" id="choose">Load sample scans</button><input id="local" type="file" multiple accept="image/png" hidden><a href="scans.zip" download>Get sample ZIP</a><span id="result" role="status">Choose one complete sample folder after unzipping. Matching happens on this device.</span></div>
 <section class="stats"><div><small>Scanned pages</small><b id="size"></b></div><div><small>Open questions</small><b id="pending"></b></div><div><small>Complete records</small><b id="count"></b></div></section>
 <p id="warn"></p><nav id="nav" aria-label="Pages"></nav>
 <main><section class="papers" id="paper"></section>
-<section class="panel"><small id="status" class="chip"></small><h2 id="question"></h2><p id="reason"></p><p id="cue" class="note"></p>
+<section class="panel"><small id="status" class="chip"></small><h2 id="question"></h2><p id="direct"></p><p id="reason"></p><p id="cue" class="note"></p>
 <small>Patram on this page</small><blockquote id="text"></blockquote>
 <div class="row"><button class="hot" id="split">New document</button><button class="primary" id="join">Continue</button></div>
 <div class="row"><button id="undo">Undo choice</button><button id="next">Next open page →</button></div>
@@ -82,7 +90,8 @@ function draw(){
  const fixed=Object.hasOwn(manual,index);
  put('status',fixed?'Manual choice':label(b.status));$('status').className='chip'+(value(index)!=null?' ok':'');
  put('question',index?'Does page '+(index+1)+' start a document?':'First page of this packet');
- put('reason','Original decision · '+(b.value===null?label(b.status):b.value?'New document':'Continue')+' — '+b.reason);
+ put('direct','Patram first pass   /   '+(r.start==null?'Unclear':r.start?'New document':'Continue'));
+ put('reason','Sandhi · '+(b.value===null?label(b.status):b.value?'New document':'Continue')+' · '+(b.reason==='total readings disagree'?'The page counts disagree. Check the printed page number.':b.reason==='Balance mismatch'?'The closing balance does not match the next opening balance.':b.reason));
  put('cue',b.evidence);put('text',[r.text,r.second_text].filter(Boolean).join('\n')||'No transcription returned.');
  put('model',[r.model,r.revision].filter(Boolean).join('  /  '));
  put('action',fixed?'Your choice · '+(manual[index]?'New document':'Continue'):'Select a decision to confirm or override.');
@@ -122,5 +131,21 @@ $('zip').onclick=()=>{
  }
  download(zip(files),'sandhi.zip')
 };
+$('choose').onclick=()=>$('local').click();
+$('local').onchange=async e=>{
+ const files=Array.from(e.target.files).sort((a,b)=>a.name.localeCompare(b.name));
+ e.target.value='';
+ if(!files.length)return;
+ put('result','Checking scan fingerprints…');
+ try{
+ const hashes=await Promise.all(files.map(async f=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('')));
+ const k=payload.bundles.findIndex(b=>b.readings.length===hashes.length&&b.readings.every((r,i)=>r.sha256===hashes[i]));
+ if(k<0){put('result','No match. The replay accepts complete sample packets only. Use the Python app for new pages.');return}
+ $('pack').value=k;load();put('result',files.length+' scans verified by SHA-256   /   Loaded saved Patram readings for packet '+(k+1));
+ }catch{put('result','Could not verify the scans. Open the HTTPS demo or use the Python app.')}
+};
+$('pack').onchange=()=>{put('result','Saved readings   /   Packet '+(Number($('pack').value)+1));load()};
+if(payload.source!=='Hosted Patram · cached development run')$('ingest').hidden=true;
+if($('ingest').hidden)$('ingest').style.display='none';
 load()
 </script><script type="text/plain" id="manrope-license">__LICENSE__</script></body></html>
