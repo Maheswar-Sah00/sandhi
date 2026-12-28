@@ -1,47 +1,73 @@
-# Sandhi  /  सन्धि
+<p align="center"><img src="assets/banner.png" alt="Sandhi compares pages one and two of a rent agreement. Both carry reference EX378913." width="100%"></p>
 
-**Can a lender trust this field?** Sandhi gives each answer an Accept, Review or Abstain decision. See the [Track 3 plan](docs/track-3.md) for field evaluation. The published demo, report and boundary results below cover secondary bundle splitting pending checklist confirmation.
+<h1 align="center">Sandhi · सन्धि</h1>
+<p align="center"><strong>Document splitting with BharatGen Patram 1.5</strong><br>Patram Innovision Hackathon · Track 3 · Zero silent errors</p>
 
-[Try the replay](https://maheswar-sah00.github.io/sandhi/?v=1) · [Watch the captioned demo](https://maheswar-sah00.github.io/sandhi/watch.html) · [Two-page report](Sandhi.pdf) · [Track 3 checklist](SUBMISSION_CHECKLIST.md)
+<p align="center">
+<a href="https://maheswar-sah00.github.io/sandhi/"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-393EE1?style=for-the-badge"></a>
+<a href="https://maheswar-sah00.github.io/sandhi/watch.html?v=narrated"><img alt="Watch the narrated demo" src="https://img.shields.io/badge/Watch_2m_42s-14163D?style=for-the-badge"></a>
+<a href="submission/Sandhi.pdf"><img alt="Read the report" src="https://img.shields.io/badge/Two_page_report-B84812?style=for-the-badge"></a>
+</p>
 
-![A scan goes through Patram, neighbour checks, and review before export](docs/flow.svg)
+## 🎯 The page that nearly became a second file
 
-## Held-out page breaks
+A lender receives one scan with a salary slip, a bank statement and a rent agreement. On page five of [our example](submission/screenshots/1-accepted.png), the heading **Rent agreement** appears again. Patram calls it a new document.
 
-These runs used **hosted BharatGen Patram 1.5**. Its served revision is unknown. They do not verify the performance of our pinned open-weight reader. The [older Colab run](archive/README.md) used a different prompt and pipeline. We exclude it from this table.
+Look one page back. Both pages carry the same reference, and the page counter moves from **1 of 3** to **2 of 3**. Splitting here would separate the terms from the rest of the agreement.
 
-| Test | Pages | Plain wrong / gaps | Correct / accepted | Accuracy | Coverage | Review | Abstain | Error upper bound |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [GST circulars](results/gst/summary.json) | 107 | 10/99 | 64/64 | 100.00% | 64.65% | 35.35% | 0.00% | 4.57% |
-| [Fictional SAMPLE](results/sample/summary.json) | 687 | 190/591 | 368/368 | 100.00% | 62.27% | 37.73% | 0.00% | 0.81% |
-| [OpenPSS LONG](results/openpss/summary.json) | 662 | 486/660 | 158/580 | 27.24% | 87.88% | 12.12% | 0.00% | 75.79% |
+Sandhi records the evidence for each break and keeps the original decision alongside any correction.
 
-The first page starts a packet by definition. Plain Patram must answer every other gap, treating a missing answer as continuation. Sandhi reports accuracy within the accepted set. Coverage divides accepted answers by all gaps. Review requests a human decision. Abstention leaves a gap unresolved. The last column is the one-sided exact 95% upper limit on accepted error under independent sampling. Pages within a packet are correlated. Each summary also reports bundle failures, ablations, field scores and per-condition results. Inspect the adjacent curve.csv and errors.jsonl.
+## 🔄 Try one decision
 
-**Unsafe on these Dutch scans.** Patram returned page one for 632 of 662 images. Sandhi accepted 422 false splits. A page number and a start prediction from one model can repeat the same error. See the [failure breakdown](results/openpss/diagnostic.json).
+<img src="assets/workflow.png" width="100%" alt="Read the scan, compare adjacent pages, review conflicts and export only settled records.">
 
-**Field failure.** Sandhi accepted 7 GST references and 3 were wrong. Patram confused the circular number with an office file number. Check these fields manually. The split score says nothing about a field’s correctness.
+1. [Open the review desk](https://maheswar-sah00.github.io/sandhi/) and select **Packet 2**. It replays fictional forms.
+2. Compare the invoice and utility bill. The page counts disagree, so Sandhi asks for help.
+3. Choose **New document**, then **Download records + audit**. Open the ZIP. The bill stays with its second page, its uncertain reference stays blank, and the audit keeps both decisions.
 
-## Reproduce offline
+| A break needs review | The clerk can inspect each field |
+|---|---|
+| ![Invoice and utility bill](submission/screenshots/2-review.png) | ![Field evidence and exported records](submission/screenshots/3-fields.png) |
 
-With Python 3.11 or 3.12, from the repository root, run `python evaluate.py`. It checks the saved inputs and decisions in a temporary folder. No GPU, API key or third-party Python package is required. [Frozen policy](https://github.com/Maheswar-Sah00/sandhi/tree/frozen-v1) · [Test protocol](docs/protocol.md) · [Sources and limits](docs/sources.md).
+## 🏗️ How it works
 
-## Try it on a scan
+<img src="assets/architecture.png" width="100%" alt="The reader and rules produce decisions before the offline evaluator opens the labels.">
 
-For the browser replay, download the sample ZIP, unzip it and select every PNG in one packet. The browser matches each file against the saved SHA-256 values. It never sends scans to a server. Try packet two. Inspect the invoice and utility bill, choose **New document**, then download the records and audit. The export preserves the model decision alongside your correction.
+| Problem | What Sandhi checks |
+|---|---|
+| A repeated heading looks like a new file | Consecutive printed pages, matching totals and a shared reference or matching holder, date and document type can outweigh the initial split prediction. |
+| A scan is unclear | [Patram](reader/) can reread an enlarged header. [The rules](engine/) send weak or conflicting evidence for review and abstain when evidence is absent. |
+| A page contains a command | The [review desk](submission/screenshots/4-attack.png) flags instruction-like text that Patram transcribes. A command it misses can slip through. |
+| One unresolved page affects a whole record | The [exporter](site/template.html) holds the record until every boundary inside and around it is settled. |
 
-For new pages, install requirements.txt and reader/gpu.txt with a CUDA build of PyTorch. Run `streamlit run app/review.py`. Select Upload pages in the sidebar. Use numbered filenames in reading order. Provide matching saved readings or use an authorised GPU with HF_TOKEN. [Colab](https://colab.research.google.com/github/Maheswar-Sah00/sandhi/blob/main/reader/Colab.ipynb) · [Kaggle](reader/Kaggle.ipynb) · [Patram weights](https://huggingface.co/bharatgenai/Patram1.5-7B)
+## 📊 What the tests showed
 
-## How the decision works
+We [froze the rules](https://github.com/Maheswar-Sah00/sandhi/tree/frozen-v1) before generating the held-out sets. **Hosted Patram 1.5** read these images. Its served revision is unknown. Each gap between pages counts once. Plain Patram must decide every gap, treating an unknown as continuation.
 
-Patram reads each image and sometimes a larger header crop. The engine compares printed page counts, references, holders, headings and balances. Consecutive pages with matching totals and matching identity evidence can outweigh the direct split prediction. These checks share a reader and can fail together. Detected commands trigger review. A command omitted from the reading can escape detection.
+| Test | Plain errors / gaps | Correct / accepted | Accuracy | Coverage | Review | 95% error limit |
+|---|---:|---:|---:|---:|---:|---:|
+| [Real GST circulars](results/gst/summary.json) | 10/99 | 64/64 | 100% | 64.65% | 35.35% | 4.57% |
+| [Fictional SAMPLE forms](results/sample/summary.json) | 190/591 | 368/368 | 100% | 62.27% | 37.73% | 0.81% |
+| [OpenPSS LONG](results/openpss/summary.json) | 486/660 | 158/580 | 27.24% | 87.88% | 12.12% | 75.79% |
 
-Every break inside and around a record must be settled. Missing or conflicting fields remain blank. Exporting a record does not verify its contents. There is no external OCR in this path. The [archive](archive/) preserves a separate historical experiment.
+Accuracy counts accepted decisions only. Coverage tells you how many gaps the clerk could skip. All remaining gaps went to review. The one-sided bound assumes independent decisions. Pages can fail together, so we also counted packets with an accepted boundary error. GST had 0/8, SAMPLE 0/96 and OpenPSS 2/2.
 
-The SAMPLE forms use invented data. GST is a custom grouping of published documents. OpenPSS is a small slice of a Dutch benchmark. No real customer files or handwriting-specific evaluation were used.
+**Open weights on Kaggle.** [Patram 1.5 7B in NF4 on a T4](data/gpu-dev/results/summary.json) read 30 development pages. Sandhi accepted 13 of 25 gaps, got all 13 right and referred 12. At 52% coverage, the upper error limit was still 20.58%. This small check cannot establish performance on the held-out sets.
 
+## 🔎 What I’d change
 
+- **Check whether the evidence is independent.** Patram reported page one on [632 of 662 Dutch scans](results/openpss/diagnostic.json). Sandhi trusted two signals from the same reader and accepted 422 false splits. I would keep this layout under manual review.
+- **Read the label with the number.** On GST circulars, [3 of 7 accepted references](results/gst/errors.jsonl) were wrong. A file number passed as a circular number. Correct page breaks did not guarantee correct fields.
+- **Measure the cost of rereading.** Without the second pass, [412 SAMPLE gaps](results/sample/summary.json) passed with no observed errors. With it, 368 did. Neither GST nor SAMPLE reached the 70% coverage goal with the full policy.
 
-## Separate open-weight check
+## 🧪 Reproduce the results
 
-On a separate Kaggle T4 run, we used Patram 1.5 open weights on 30 development pages. 13 of 13 accepted decisions were right. We sent 12 of 25 to review. Coverage was 52%. The table above uses hosted Patram on held-out pages. [Read the saved answers](data/gpu-dev/dev-open.jsonl) · [See the scores](data/gpu-dev/results/summary.json)
+From the repository root with Python 3.11 or newer, run
+
+```bash
+python evaluate.py
+```
+
+The [scorer](eval/) checks saved decisions and hashes without a GPU or key. For new scans, see the [reader setup](reader/README.md) and [upload app](app/review.py).
+
+[Submission files](submission/) · [Sources and limits](docs/sources.md) · [Hindi-English development check](results/bilingual-dev/summary.json) · [Editable diagrams](assets/src/) · [Earlier experiment](archive/)

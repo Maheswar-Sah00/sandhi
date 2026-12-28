@@ -63,10 +63,11 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest",default="data/dev/manifest.jsonl")
     parser.add_argument("--readings",default="data/dev/readings.jsonl")
-    parser.add_argument("--output",default="site/index.html")
+    parser.add_argument("--output",default="docs/index.html")
     parser.add_argument("--limit",type=int,default=3)
     args=parser.parse_args()
     from itertools import islice
     bundles=list(islice(grouped(args.manifest,args.readings),args.limit))
     Path(args.output).write_text(render(bundles),encoding="utf-8")
     print("Exported",len(bundles),"bundles to",args.output)
+

@@ -1,0 +1,30 @@
+TITLE
+Sandhi | When should a scan become two documents?
+
+DESCRIPTION
+Page two of a rent agreement has the same heading as page one. In our demo, Patram sees that heading and calls it a new document. A clerk who follows that suggestion could end up filing the two halves of the agreement separately.
+
+I built Sandhi to catch mistakes like this. It compares what BharatGen’s Patram 1.5 reads on neighbouring pages. In this case, the reference number stays the same and the page numbers follow in order. Sandhi keeps the agreement together.
+
+When the evidence conflicts, the clerk sees both scans and the reason for review. If there’s too little evidence, Sandhi abstains. The export keeps the original answer alongside any correction.
+
+On real GST circulars, Sandhi accepted 64 of 99 decisions. All 64 were correct. It struggled on low-resolution Dutch archive scans, where it accepted 422 false splits. Patram kept reporting page one, and our checks trusted that signal too much.
+
+Those benchmarks used hosted Patram. I also ran the open weights on a Kaggle T4. On 30 development pages, Sandhi accepted 13 of 25 decisions, got all 13 right and sent 12 for review.
+
+VIDEO URL
+https://maheswar-sah00.github.io/sandhi/watch.html?v=narrated
+
+DEMO LINK
+https://maheswar-sah00.github.io/sandhi/
+
+REPOSITORY URL
+https://github.com/Maheswar-Sah00/sandhi
+
+INSTRUCTIONS TO RUN
+1. Open the demo and choose Packet 2. It uses saved Patram readings, so you can try it without a GPU or API key.
+2. Compare the invoice and utility bill. Choose New document, then select Download records + audit. The ZIP includes the original decision and your correction.
+3. To reproduce the benchmark tables, extract Source.zip and run python evaluate.py from the extracted folder with Python 3.11 or newer. The compact upload omits the large SAMPLE scan collection. The full repository includes those images.
+4. For fresh inference, open reader/Colab.ipynb with an authorised Hugging Face account and a GPU runtime.
+
+
