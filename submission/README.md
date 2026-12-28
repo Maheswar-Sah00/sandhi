@@ -21,3 +21,4 @@
 - **Limits.** Dutch scans produced false splits. GST references sometimes contained the wrong identifier. See the [report](Sandhi.pdf) before relying on the split or field results.
 
 The compact source package omits the historic archive and the full SAMPLE image collection to fit the upload limit. Clone the repository to check every included scan against its digest.
+The video and saved demo show the original decisions. New uploads in the Python app use the [follow-up policy](../transfer/README.md). Run python -m transfer.replay to verify the updated numbers separately.

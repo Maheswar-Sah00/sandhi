@@ -5,3 +5,4 @@ beautifulsoup4
 pymupdf
 numpy
 pyarrow
+scikit-learn==1.7.2

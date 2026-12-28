@@ -54,11 +54,13 @@ Accuracy counts accepted decisions only. Coverage tells you how many gaps the cl
 
 **Open weights on Kaggle.** [Patram 1.5 7B in NF4 on a T4](data/gpu-dev/results/summary.json) read 30 development pages. Sandhi accepted 13 of 25 gaps, got all 13 right and referred 12. At 52% coverage, the upper error limit was still 20.58%. This small check cannot establish performance on the held-out sets.
 
-## 🔎 What I’d change
+## 🔎 After the first failure
 
-- **Check whether the evidence is independent.** Patram reported page one on [632 of 662 Dutch scans](results/openpss/diagnostic.json). Sandhi trusted two signals from the same reader and accepted 422 false splits. I would keep this layout under manual review.
-- **Read the label with the number.** On GST circulars, [3 of 7 accepted references](results/gst/errors.jsonl) were wrong. A file number passed as a circular number. Correct page breaks did not guarantee correct fields.
-- **Measure the cost of rereading.** Without the second pass, [412 SAMPLE gaps](results/sample/summary.json) passed with no observed errors. With it, 368 did. Neither GST nor SAMPLE reached the 70% coverage goal with the full policy.
+These [follow-up checks](results/transfer/validation.json) reuse known scans. The table above and the film preserve the original results.
+
+- **Repeated headings.** Reading the printed counter when structured totals disagreed raised SAMPLE coverage to 75.63% (447/447 right). GST stayed at 64.65%.
+- **Wrong identifier.** [GST references](results/transfer/references.json) originally had 3 errors in 7 accepted. Checking the label in both views left 4/4 correct and 20 for review.
+- **Unfamiliar scans.** Patram reported page one on 632 of 662 scans. The guard sends every gap in these two streams to review. A [layout-only control](transfer/) reached 78.01% accuracy at 70.06% coverage on two further streams. That is unsafe for automatic filing.
 
 ## 🧪 Reproduce the results
 

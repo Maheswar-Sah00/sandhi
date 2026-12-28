@@ -9,8 +9,8 @@ import argparse
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from engine import conflicts
-from transfer.guard import guarded
+from engine import conflicts, decide
+from transfer.counters import checked
 
 def encode(raw):
     return base64.b64encode(raw).decode("ascii")
@@ -37,9 +37,9 @@ def grouped(manifest,readings):
             images.append(p.read_bytes())
             if hashlib.sha256(images[-1]).hexdigest()!=row["sha256"]:
                 raise ValueError("Manifest checksum mismatch")
-        yield package(bid,images,[reads[r["page_id"]] for r in rows])
+        yield package(bid,images,[reads[r["page_id"]] for r in rows], policy=decide)
 
-def package(bid,images,reads):
+def package(bid,images,reads,policy=checked):
     safe=[]
     for raw,r in zip(images,reads,strict=True):
         if hashlib.sha256(raw).hexdigest()!=r["sha256"]:
@@ -48,7 +48,7 @@ def package(bid,images,reads):
         if not mime:
             raise ValueError("Use PNG or JPEG pages")
         safe.append(dict(image=encode(raw),mime=mime,**{k:r.get(k) for k in ("model","revision","prompt_hash","page_id","sha256","text","second_text","fields","second","start","second_start")}))
-    return dict(bundle=bid,readings=safe,decisions=guarded(reads),conflicts=conflicts(reads))
+    return dict(bundle=bid,readings=safe,decisions=policy(reads),conflicts=conflicts(reads))
 
 def render(bundles,source="Saved Patram readings"):
     if not bundles:
@@ -71,5 +71,7 @@ if __name__=="__main__":
     bundles=list(islice(grouped(args.manifest,args.readings),args.limit))
     Path(args.output).write_text(render(bundles),encoding="utf-8")
     print("Exported",len(bundles),"bundles to",args.output)
+
+
 
 

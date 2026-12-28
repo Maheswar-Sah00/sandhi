@@ -1,0 +1,44 @@
+{
+  "gst": {
+    "n": 24,
+    "accepted": 4,
+    "correct": 4,
+    "wrong": 0,
+    "review": 20,
+    "abstain": 0,
+    "accuracy": 100.0,
+    "coverage": 16.6667,
+    "review_pct": 83.3333,
+    "abstain_pct": 0.0,
+    "unresolved_pct": 83.3333,
+    "upper_error_95": 52.713
+  },
+  "official-dev": {
+    "n": 12,
+    "accepted": 0,
+    "correct": 0,
+    "wrong": 0,
+    "review": 12,
+    "abstain": 0,
+    "accuracy": null,
+    "coverage": 0.0,
+    "review_pct": 100.0,
+    "abstain_pct": 0.0,
+    "unresolved_pct": 100.0,
+    "upper_error_95": null
+  },
+  "sample": {
+    "n": 687,
+    "accepted": 456,
+    "correct": 454,
+    "wrong": 2,
+    "review": 136,
+    "abstain": 95,
+    "accuracy": 99.5614,
+    "coverage": 66.3755,
+    "review_pct": 19.7962,
+    "abstain_pct": 13.8282,
+    "unresolved_pct": 33.6245,
+    "upper_error_95": 1.3742
+  }
+}
