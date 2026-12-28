@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandhi • Document desk</title>
+<style>
+@font-face{font-family:Manrope;src:url(data:font/ttf;base64,__FONT__)}
+*{box-sizing:border-box}body{margin:auto;background:#fff8ed;color:#161934;font:15px Manrope,Arial,sans-serif;max-width:1360px;padding:18px}
+header{position:relative;padding:26px 34px;background:#101536;color:#fff8ed;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header:before{content:"";width:440px;height:430px;position:absolute;right:1%;top:-120%;background:repeating-radial-gradient(ellipse at 30% 65%,transparent 0 7px,#ff813e 8px 9px);border-radius:50%;transform:rotate(-30deg);opacity:.7}
+h1,h2,h3,p{margin:0 0 8px;letter-spacing:-.035em}h1{font-size:38px}h1 i{color:#ff813e}small,label,.meta{font:700 12px Consolas,monospace;letter-spacing:.07em;text-transform:uppercase}
+header div,header select{z-index:1}header small{color:#8bf0d6}button,select{font:700 14px Manrope,Arial;cursor:pointer;border:1px solid #d6d5cd;border-radius:11px;color:inherit;padding:11px 14px;background:#fffdf7;transition:.2s}
+button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 4px 8px #10153616}select{color:#101536}
+button.primary{background:#101536;color:white;border-color:#101536}button.hot{background:#ff823f;border-color:#ff823f;color:#101536}button:disabled{opacity:.45;cursor:default}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.stats div,.panel,.papers,footer,details{border:1px solid #e5dfd5;border-radius:16px;padding:18px 20px;background:#fffdf8}
+.stats b{font-size:28px;line-height:1;display:block;margin-top:8px}.stats div:nth-child(2){background:#ffe9d4}
+nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:12px 0}nav button{font-size:13px;padding:8px 12px}nav .chosen{outline:2px solid #101536;outline-offset:2px}nav .open{background:#ffdfc2}nav .fixed{background:#c6f4e5}
+main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(335px,1fr);gap:14px}
+.papers{background:#eee8dd;display:flex;gap:14px;align-items:center;justify-content:center}
+figure{margin:0;min-width:0;flex:1;text-align:center}img{width:100%;object-fit:contain;max-height:495px;display:block;cursor:zoom-in;box-shadow:0 6px 14px #10153617;background:white}figcaption{margin-top:10px;font-size:13px}
+.panel{overflow-wrap:anywhere}.panel h2{font-size:24px}.chip{display:inline-block;padding:7px 11px;color:#101536;background:#ffe1c9;border-radius:20px;margin-bottom:14px}.ok{background:#c6f4e5}
+blockquote{margin:14px 0 20px;padding-left:14px;border-left:4px solid #ff813e;line-height:1.6;white-space:pre-wrap}.note{font-size:13px;color:#606177;line-height:1.5;margin:10px 0}
+footer{margin-top:14px}summary{cursor:pointer;font-weight:800}details{margin-top:12px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;border-bottom:1px solid #ddd;padding:10px 7px;vertical-align:top}#warn{color:#932f13;font-weight:bold}
+dialog{width:min(98vw,1200px);max-height:96vh;padding:0;border:0;border-radius:10px}dialog img{max-height:none;cursor:zoom-out}dialog button{position:sticky;top:12px;float:right;margin:8px}dialog::backdrop{background:#101536ce}
+@media(max-width:840px){main{grid-template-columns:1fr}body{padding:8px}.stats div{padding:10px}header{padding:20px;align-items:start;flex-direction:column}header:before{opacity:.25}.stats{gap:6px}small{font-size:10px}}
+</style></head>
+<body><header><div><small>BharatGen &nbsp; / &nbsp; Patram 1.5</small><h1><i>//</i> Sandhi</h1><span id="source"></span></div><select id="pack" aria-label="Packet"></select></header>
+<section class="stats"><div><small>Scanned pages</small><b id="size"></b></div><div><small>Open questions</small><b id="pending"></b></div><div><small>Complete records</small><b id="count"></b></div></section>
+<p id="warn"></p><nav id="nav" aria-label="Pages"></nav>
+<main><section class="papers" id="paper"></section>
+<section class="panel"><small id="status" class="chip"></small><h2 id="question"></h2><p id="reason"></p><p id="cue" class="note"></p>
+<small>Patram on this page</small><blockquote id="text"></blockquote>
+<div class="row"><button class="hot" id="split">New document</button><button class="primary" id="join">Continue</button></div>
+<div class="row"><button id="undo">Undo choice</button><button id="next">Next open page →</button></div>
+<div id="action" role="status" class="note"></div>
+</section></main>
+<details><summary>Field evidence for the selected page</summary><table><thead><tr><th>Field</th><th>Decision</th><th>Value</th><th>Evidence</th><th>Reason</th></tr></thead><tbody id="fields"></tbody></table></details>
+<footer><h2>Ready to export</h2><p id="ranges"></p><p class="note">Only records with settled page breaks appear here. Recheck accepted answers before release. Unconfirmed fields stay blank.</p>
+<div class="row"><button id="zip" class="primary">Download records + audit</button><button id="json">Save audit</button><button id="reset">Reset packet</button></div></footer>
+<details><summary>How this replay works</summary><p>Patram read the original scans. The display uses its saved answers and rules run before the replay. Selecting a page lets you review the break before it. Orange means unresolved and green means manually settled. Click a scan to zoom. Changes stay in this session until downloaded.</p><p id="model"></p></details>
+<dialog id="zoom"><button onclick="this.parentNode.close()">Close</button><img id="large" alt="Full scan"></dialog>
+<script>
+const payload=__PAYLOAD__, $=id=>document.getElementById(id), make=tag=>document.createElement(tag);
+function put(id,text){$(id).textContent=text}
+const corrections=payload.bundles.map(()=>({}));
+let item,manual,index,spans,open;
+put('source',payload.source+'   /   Document review');
+payload.bundles.forEach((b,i)=>$('pack').add(new Option('Packet '+(i+1)+'   ·   '+b.readings.length+' pages',i)));
+function load(){
+ item=payload.bundles[$('pack').value];manual=corrections[$('pack').value];
+ index=item.decisions.findIndex((d,i)=>!Object.hasOwn(manual,i)&&d.boundary.status!='accept');
+ if(index<0)index=Math.min(item.decisions.length-1,1);
+ draw();
+}
+function value(i){const b=item.decisions[i].boundary;return Object.hasOwn(manual,i)?manual[i]:b.status==='accept'?b.value:null}
+function label(s){return s==='review'?'send for review':s}
+function draw(){
+ const n=item.decisions.length,active=item.decisions[index],b=active.boundary,r=item.readings[index];
+ open=[];spans=[];let cuts=[0];$('nav').replaceChildren();
+ item.decisions.forEach((d,i)=>{
+  const v=value(i);if(v===null)open.push(i);if(i&&v===true)cuts.push(i);
+  const el=make('button');el.textContent=String(i+1).padStart(2,'0')+(v===null?' ?':v?' ↗':' ·');
+  el.className=(i===index?'chosen ':'')+(v===null?'open':Object.hasOwn(manual,i)?'fixed':'');
+  el.onclick=()=>{index=i;draw()};$('nav').append(el);
+ });
+ cuts.push(n);
+ for(let i=1;i<cuts.length;i++){
+   const a=cuts[i-1],z=cuts[i];if(open.some(k=>k>=a&&k<z))continue;
+   const fields={};for(const key of ['type','title','holder','ref','date']){
+    const vs=new Map();for(const d of item.decisions.slice(a,z)){
+      const f=d.fields[key];if(f.status==='accept'&&f.value!=null)vs.set(String(f.value).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''),f.value)
+    }fields[key]=vs.size===1?[...vs.values()][0]:null;
+   }
+   spans.push({first:a+1,last:z,fields})
+ }
+ put('size',n);put('pending',open.length);put('count',spans.length);
+ put('warn',item.conflicts.length?'Check holder names before release: '+item.conflicts.join(' / '):'');
+ $('paper').replaceChildren();
+ for(const i of index?[index-1,index]:[index]){
+  const figure=make('figure'),pic=make('img'),caption=make('figcaption'),scan=item.readings[i];pic.src='data:image/'+scan.mime+';base64,'+scan.image;
+  pic.alt='Page '+(i+1);caption.textContent=pic.alt+'   /   Zoom';
+  pic.onclick=()=>{$('large').src=pic.src;$('zoom').showModal()};figure.append(pic,caption);$('paper').append(figure);
+ }
+ const fixed=Object.hasOwn(manual,index);
+ put('status',fixed?'Manual choice':label(b.status));$('status').className='chip'+(value(index)!=null?' ok':'');
+ put('question',index?'Does page '+(index+1)+' start a document?':'First page of this packet');
+ put('reason','Original decision · '+(b.value===null?label(b.status):b.value?'New document':'Continue')+' — '+b.reason);
+ put('cue',b.evidence);put('text',[r.text,r.second_text].filter(Boolean).join('\n')||'No transcription returned.');
+ put('model',[r.model,r.revision].filter(Boolean).join('  /  '));
+ put('action',fixed?'Your choice · '+(manual[index]?'New document':'Continue'):'Select a decision to confirm or override.');
+ $('undo').disabled=!fixed;$('join').disabled=!index;$('next').disabled=!open.length;
+ $('fields').replaceChildren();for(const [k,f] of Object.entries(active.fields)){
+  const tr=make('tr');for(const v of [k,label(f.status),f.value??'—',f.evidence,f.reason]){const td=make('td');td.textContent=v;tr.append(td)}$('fields').append(tr)
+ }
+ put('ranges',spans.map(s=>'Pages '+s.first+'–'+s.last+'  '+(s.fields.type||'')).join('   /   ')||'Resolve the missing boundaries to release a record.');
+ $('zip').disabled=!spans.length;
+}
+$('pack').onchange=load;$('large').onclick=()=>$('zoom').close();
+$('split').onclick=()=>{manual[index]=true;draw()};$('join').onclick=()=>{manual[index]=false;draw()};
+$('undo').onclick=()=>{delete manual[index];draw()};$('next').onclick=()=>{index=open.find(k=>k>index)??open[0];draw()};
+$('reset').onclick=()=>{corrections[$('pack').value]={};load()};
+function audit(){return JSON.stringify({source:payload.source,bundle:item.bundle,model_reads:item.readings.map(({image,...r})=>r),automatic:item.decisions,holder_conflicts:item.conflicts,manual_before_page:Object.fromEntries(Object.entries(manual).map(([i,v])=>[Number(i)+1,v])),released:spans},null,2)}
+function download(blob,name){const a=make('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('json').onclick=()=>download(new Blob([audit()],{type:'application/json'}),'sandhi-audit.json');
+// Uncompressed ZIP32 preserves exact page bytes. All entry names are generated locally.
+const encoder=new TextEncoder();
+function zip(files){
+ let blocks=[],directory=[],offset=0,size=0;
+ const u16=v=>[v&255,(v>>>8)&255],u32=v=>[...u16(v),...u16(v>>>16)];
+ for(const [name,buf] of files){
+  let crc=-1;for(const b of buf){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
+  const path=encoder.encode(name),meta=[20,0,0,0,0,0,0,0,33,0,...u32(~crc),...u32(buf.length),...u32(buf.length),...u16(path.length),0,0];
+  const head=new Uint8Array([80,75,3,4,...meta,...path]);
+  const entry=new Uint8Array([80,75,1,2,20,0,...meta,0,0,0,0,0,0,0,0,0,0,...u32(offset),...path]);
+  blocks.push(head,buf);directory.push(entry);offset+=head.length+buf.length;size+=entry.length;
+ }
+ const end=new Uint8Array([80,75,5,6,0,0,0,0,...u16(files.length),...u16(files.length),...u32(size),...u32(offset),0,0]);
+ return new Blob([...blocks,...directory,end],{type:'application/zip'})
+}
+$('zip').onclick=()=>{
+ const files=[['audit.json',encoder.encode(audit())]];
+ for(const s of spans)for(let j=s.first;j<=s.last;j++){
+  const r=item.readings[j-1];files.push(['record-'+s.first+'-'+s.last+'/page-'+j+'.'+r.mime,Uint8Array.from(atob(r.image),c=>c.charCodeAt(0))])
+ }
+ download(zip(files),'sandhi.zip')
+};
+load()
+</script><script type="text/plain" id="manrope-license">__LICENSE__</script></body></html>
