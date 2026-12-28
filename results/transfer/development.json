@@ -1,0 +1,38 @@
+{
+  "dev": {
+    "n": 125,
+    "accepted": 109,
+    "correct": 109,
+    "wrong": 0,
+    "review": 16,
+    "abstain": 0,
+    "accuracy": 100.0,
+    "coverage": 87.2,
+    "review_pct": 12.8,
+    "abstain_pct": 0.0,
+    "unresolved_pct": 12.8,
+    "upper_error_95": 2.711,
+    "true_starts": 50,
+    "caught": 47,
+    "missed": 0,
+    "false_splits": 0
+  },
+  "official-dev": {
+    "n": 59,
+    "accepted": 48,
+    "correct": 48,
+    "wrong": 0,
+    "review": 11,
+    "abstain": 0,
+    "accuracy": 100.0,
+    "coverage": 81.3559,
+    "review_pct": 18.6441,
+    "abstain_pct": 0.0,
+    "unresolved_pct": 18.6441,
+    "upper_error_95": 6.0504,
+    "true_starts": 8,
+    "caught": 7,
+    "missed": 0,
+    "false_splits": 0
+  }
+}

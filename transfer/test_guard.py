@@ -11,3 +11,9 @@ class TestGuard(unittest.TestCase):
     def test_sequential(self):
         r=[dict(page_id=str(i),text=f"Page {i} of 5",start=i==1,fields=dict(page=i,total=5)) for i in range(1,6)]
         self.assertEqual(guarded(r),decide(r))
+    def test_second_only_circular(self):
+        r=dict(page_id='1',text='',fields={},second=dict(type='circular',ref='Office-1234'),second_text='Circular No. 14/01/2025-GST F.No. Office-1234')
+        a=guarded([r])[0]['fields']['ref']
+        self.assertEqual((a['status'],a['value']),('review',None))
+        r['second']['ref']='14/01/2025-GST'
+        self.assertEqual(guarded([r])[0]['fields']['ref']['status'],'accept')

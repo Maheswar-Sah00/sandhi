@@ -9,7 +9,8 @@ import argparse
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from engine import decide,conflicts
+from engine import conflicts
+from transfer.guard import guarded
 
 def encode(raw):
     return base64.b64encode(raw).decode("ascii")
@@ -47,7 +48,7 @@ def package(bid,images,reads):
         if not mime:
             raise ValueError("Use PNG or JPEG pages")
         safe.append(dict(image=encode(raw),mime=mime,**{k:r.get(k) for k in ("model","revision","prompt_hash","page_id","sha256","text","second_text","fields","second","start","second_start")}))
-    return dict(bundle=bid,readings=safe,decisions=decide(reads),conflicts=conflicts(reads))
+    return dict(bundle=bid,readings=safe,decisions=guarded(reads),conflicts=conflicts(reads))
 
 def render(bundles,source="Saved Patram readings"):
     if not bundles:
@@ -70,4 +71,5 @@ if __name__=="__main__":
     bundles=list(islice(grouped(args.manifest,args.readings),args.limit))
     Path(args.output).write_text(render(bundles),encoding="utf-8")
     print("Exported",len(bundles),"bundles to",args.output)
+
 
