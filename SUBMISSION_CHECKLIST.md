@@ -1,6 +1,11 @@
 # Track 3 submission checklist
 
-**Selected task** · Decide whether the next page starts another document. The participating user submits the entry on HackerEarth. No submission is made by this repository.
+**Primary task** · Assess each extracted field for lender review. Bundle splitting is secondary pending official confirmation. The evidence below records the existing run. See the [plan](docs/track-3.md) before submission.
+
+- [ ] Verify event, portal, deadline, splitting eligibility and required benchmarks against the current official checklist.
+- [ ] Confirm whether hosted readings qualify or matched open-weight evidence is mandatory.
+- [ ] Confirm language requirements, narration and submission limits. Align the 800-word README, two-page PDF and video of at most three minutes with verified field results.
+- [ ] Check field tables against replay, disclose errors and verify public links before manual submission.
 
 | Requirement | Evidence | Status |
 |---|---|---|

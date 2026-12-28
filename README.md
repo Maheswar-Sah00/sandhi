@@ -1,6 +1,6 @@
 # Sandhi  /  सन्धि
 
-**A repeated heading can split a signed agreement in two. Sandhi checks neighbouring pages before releasing a file.**
+**Can a lender trust this field?** Sandhi gives each answer an Accept, Review or Abstain decision. See the [Track 3 plan](docs/track-3.md) for field evaluation. The published demo, report and boundary results below cover secondary bundle splitting pending checklist confirmation.
 
 [Try the replay](https://maheswar-sah00.github.io/sandhi/?v=1) · [Watch the captioned demo](https://maheswar-sah00.github.io/sandhi/watch.html) · [Two-page report](Sandhi.pdf) · [Track 3 checklist](SUBMISSION_CHECKLIST.md)
 

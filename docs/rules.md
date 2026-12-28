@@ -1,3 +1,5 @@
+> The splitting guidance below records the original interpretation. Follow the [current field-first plan](track-3.md) pending confirmation of the official checklist.
+
 # Track 3 rules and data provenance
 
 Checked on 28 December 2026. The team targets **10 pm IST on 28 December**. This is a planning target. The [official event overview](https://bharatgen.hackerearth.com/#overview) lists 18–28 December 2026 and directs entrants to the [HackerEarth submission portal](https://www.hackerearth.com/community/challenges/hackathon/bharatgen-hackathon-2026/) for exact timing. Verify the portal clock and edit policy before submitting. Do not assume resubmission.
