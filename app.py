@@ -7,8 +7,27 @@ from review import releasable,prioritize
 from PIL import Image
 from bundle import records
 st.set_page_config(page_title='Sandhi | Patram 1.5',layout='wide')
-st.markdown('**SANDHI  /  सन्धि**  ·  Document review')
-st.title('Which pages belong together?')
+st.markdown("""
+<style>
+[data-testid=stAppViewContainer], [data-testid=stHeader] {background:#fff8e9;color:#101536}
+[data-testid=stSidebar]{background:#edeaff;color:#101536}
+[data-testid=stMainBlockContainer]{max-width:1240px;padding-top:4rem}
+[data-testid=stMetric]{background:#101536;color:#fff8e9;padding:16px 22px;border-radius:15px}
+[data-testid=stMetricLabel]{color:#88f6d0}
+[data-testid=stMetricValue]{font-weight:750}
+[data-testid=stImage] img{border:1px solid #d9d3c6;border-radius:12px;box-shadow:0 8px 20px #10153612;transition:transform .35s}
+[data-testid=stImage] img:hover{transform:scale(1.025)}
+.stButton button,.stDownloadButton button{border-radius:12px;transition:transform .2s}
+.stButton button:hover{transform:translateY(-2px)}
+.stButton button[kind=primary]{background:#393aed;border-color:#393aed;color:white}
+.sandhi{position:relative;overflow:hidden;background:#101536;border-radius:20px;padding:26px 32px;color:#fff8e9;margin-bottom:10px}
+.sandhi b{font-size:clamp(28px,4vw,52px);letter-spacing:-1.8px;line-height:1.35;display:block}
+.sandhi small{font:bold 13px monospace;color:#88f6d0;letter-spacing:1px}
+.sandhi:after{content:"";position:absolute;right:-12%;top:-60%;width:39%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(ellipse at 45% 52%,transparent 0px 5px,#ff8b41 5px 6px);transform:rotate(-25deg)}
+@media(max-width:950px){.sandhi:after{display:none}}
+</style>
+<div class="sandhi"><small>BHARATGEN &nbsp; / &nbsp; PATRAM 1.5</small><b><span style="color:#ff783f">//</span> Sandhi &nbsp; सन्धि</b>Which pages belong together?</div>
+""",unsafe_allow_html=True)
 images=[]
 st.caption('Patram 1.5 reads each page and compares its neighbours. Only settled records are included in the export.')
 mode=st.sidebar.radio('Reader',['Recorded API run','Local open weights','BharatGen API'])
@@ -28,7 +47,15 @@ if mode=='Recorded API run':
         r=json.loads(Path('reports/v2-'+tag+'.json').read_text())[item-200 if tag=='school' else item]
         for a in r['answers']:a.pop('expected',None)
         if tag=='school':st.caption('Delivery note mode uses the same heading checks at both settings.')
-    st.info('Recorded Patram signals. Identifiers are anonymized within this packet. No API call.')
+    st.caption('Recorded Patram decisions  /  no API calls  /  anonymized comparisons')
+    if policy!='Original':
+        score=next(v for v in json.loads(Path('reports/v2.json').read_text()) if v['dataset']==tag)
+        with st.sidebar.expander('Benchmark  /  '+tag,expanded=True):
+            st.write('Accepted accuracy')
+            st.progress(score['accuracy']/100,text=str(score['accuracy'])+'%')
+            st.write('Coverage')
+            st.progress(score['coverage']/100,text=str(score['coverage'])+'%')
+            st.caption(f"{score['review']} for review · {score['accepted']-score['correct']} errors across {score['decisions']} boundaries")
     key=dataset+str(item)
     images=[Image.open(p).convert('RGB') for p in sorted((Path('examples')/data[item]['group']).glob('*.png'))]
     if not images:st.caption('The public replay retains comparison signals only. Fresh runs display original images.')
@@ -82,12 +109,13 @@ st.write('  -  '.join(f'Pages {l}–{h}' if l!=h else f'Page {l}' for l,h in spa
 st.caption('A wrong accepted boundary can still cause an incorrect release.')
 if q:
     head=q[0];i=head['before_page']-2
+    st.divider()
     st.subheader(f'Does page {i+2} begin a new document?')
     st.write(f"Resolving this gap settles at least {head['minimum']} additional pages.")
     if images:
         for col,j in zip(st.columns(2),[i,i+1]):col.image(images[j],caption=f'Page {j+1}',width='stretch')
     for col,v,t in zip(st.columns(2),[1,0],['New document','Continuation']):
-        if col.button(t):st.session_state.review[i]=v;st.rerun()
+        if col.button(t,type='primary' if v else 'secondary',width='stretch'):st.session_state.review[i]=v;st.rerun()
 if st.button('Reset manual answers'):st.session_state.review={};st.rerun()
 if images and spans:
     st.download_button('Export settled records and audit',records(images,spans,r,st.session_state.review),'sandhi-records.zip')
