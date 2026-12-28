@@ -1,7 +1,7 @@
-numpy==2.3.5
-scikit-learn==1.7.2
-Pillow==12.0.0
-pyarrow
+pillow>=11
+streamlit>=1.41
 requests
-streamlit>=1.51
+beautifulsoup4
 pymupdf
+numpy
+pyarrow

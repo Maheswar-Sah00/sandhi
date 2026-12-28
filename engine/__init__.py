@@ -20,7 +20,7 @@ DOC = re.compile(
     r"(?:gst|tax) invoice|utility bill|employment letter|application form)\b", re.I)
 CONT = re.compile(r"\b(?:continued from|carried forward from|continuation of|brought forward)\b", re.I)
 NAME = re.compile(r"\b(?:account holder|holder|employee name|applicant|tenant|customer name|bill to|name)\s*[:\-]?\s*", re.I)
-BALANCE = re.compile(r"\b(opening|closing|brought forward|carried forward)(?: balance)?\s*[:\-]?\s*(?:inr|rs\.?|₹)?\s*([\d,]+(?:\.\d{1,2})?)", re.I)
+BALANCE = re.compile(r"\b(opening|closing|brought forward|carried forward)(?: balance)?\s*[:\-]?\s*(?:inr|rs\.?|₹)?\s*(\d[\d,]*(?:\.\d{1,2})?)", re.I)
 
 
 def norm(value):
@@ -83,6 +83,10 @@ def read(r, variant):
         repeated = a is not None and b is not None
         grounded = explicit is not None or (k not in ("page","total") and len(key(v))>=3 and bool(re.search(r"(?<!\w)"+re.escape(norm(v))+r"(?!\w)",norm(text))))
         valid = (k not in ("ref","date") or (len(key(v))>=4 and any(c.isdigit() for c in str(v))))
+        if k=="title" and first.get("type") in {None,"other","rent agreement","salary slip","utility bill","gst invoice","employment letter","bank statement","application form"}:
+            valid=valid and bool(DOC.search(str(v)))
+        if k=="ref" and first.get("type")=="circular":
+            valid=valid and bool(re.search(r"circular\s*(?:no\.?|number)?[.: -]*"+re.escape(norm(v))+r"(?![\w/-])",norm(text)))
         if k=="holder" and not (grounded and (repeated or any(
                 norm(text[m.end():]).startswith(norm(v)) for m in NAME.finditer(text)))):
             valid=False
@@ -114,7 +118,15 @@ def boundary(a,b,variant):
             tags[name] = (bool(value),str(evidence)[:120])
     x,y = [{k:f["value"] for k,f in item["fields"].items()} for item in (a,b)]
     p,q=x["page"],y["page"]
-    cue("Patram start",direct if direct is not None else b["again"],direct if direct is not None else b["again"])
+    # For a numbered run, decide from the printed evidence. The direct
+    # classification is the baseline and is retained in the audit.
+    linked = (p and q==p+1 and x["total"]==y["total"] and y["total"] and
+              (x["ref"] and key(x["ref"])==key(y["ref"]) or
+               all(x[k] and key(x[k])==key(y[k]) for k in ("type","date","holder"))))
+    if linked:
+        cue("Matching numbered record",False,f"{p}/{x['total']} to {q}/{y['total']}, direct={direct}")
+    else:
+        cue("Patram start",direct if direct is not None else b["again"],direct if direct is not None else b["again"])
     if q:
         cue("Printed page",q==1,q)
         if p and q!=1 and q!=p+1:
@@ -123,6 +135,8 @@ def boundary(a,b,variant):
             cue("Consecutive pages",False,f"{p} → {q}")
         if q!=1 and x["total"] and y["total"] and x["total"]!=y["total"]:
             issues.append("Incompatible page totals")
+    if re.search(r"continued on (?:the )?next page",a["text"],re.I):
+        cue("Previous page promises continuation",False,"Continued on next page")
     if p and p==x["total"]:
         cue("Previous last page",True,f"{p} of {p}")
     for k in ("ref","holder"):

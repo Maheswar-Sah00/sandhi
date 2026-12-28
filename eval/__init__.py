@@ -151,7 +151,7 @@ def spans(edges):
 
 
 def jsonl(path,rows):
-    path.write_text("".join(json.dumps(r,ensure_ascii=False,allow_nan=False)+"\n" for r in rows), encoding="utf-8")
+    path.write_text("".join(json.dumps(r,ensure_ascii=False,allow_nan=False)+"\n" for r in rows), encoding="utf-8", newline="")
 
 
 def run(manifest,readings,labels,out,require_images=False,once=False,decide=None):
@@ -175,7 +175,8 @@ def run(manifest,readings,labels,out,require_images=False,once=False,decide=None
     for bundle,seq in groups.items():
         rows=pairs("full",seq[1:])
         actual=spans([y for a,y in rows])
-        released=spans([a["value"] if a["status"]=="accept" else None for a,y in rows])
+        from engine import release
+        released={(d["first"],d["last"]) for d in release([pred["full"][p] for p in seq])}
         stats.append(dict(bundle_id=bundle,**metrics(rows),true_documents=len(actual),
                           released=len(released),exactly_released=len(actual&released)))
         for p in seq:

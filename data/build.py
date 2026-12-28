@@ -21,16 +21,16 @@ def page(t,holder,ref,date,p,n,style,cond,seed):
  elif style in (1,4):txt(74,50,org,44,True,color);line(129)
  else:txt(580,60,org,37,True,color);d.rectangle((72,46,415,101),outline=color,width=3);txt(98,61,'SAMPLE COPY',30,True,color)
  if cond!='missing_header' or p==1:
-  txt(74,181,TYPES[t],56,True,color)
-  txt(74,289,'Holder: '+holder,34,True)
-  txt(690,289,'Reference: '+ref,31,True)
+  txt(295 if style>=3 else 74,181,TYPES[t],48 if style>=3 else 56,True,color)
+  txt(665 if style>=3 else 74,289,'Holder: '+holder,34,True)
+  txt(74 if style>=3 else 690,289,'Reference: '+ref,31,True)
   txt(74,366,'Date: '+date)
   if style in [1,3,5]:txt(800,366,f'Page {p} of {n}',31,True)
   line(437)
  title=['Pay components','Transaction history','Terms of tenancy','Item details','Consumption details','Terms of employment','Applicant declarations'][t]
  txt(74,511,title,38,True,color)
  labels=[['Basic pay','Housing allowance','Travel reimbursement','Deductions'],['Opening balance','Deposit','Transfer','Closing balance'],['Rent due date','Notice period','Security deposit','Monthly rent'],['Stationery','Notebooks','Folders','Tax'],['Previous reading','Current reading','Units billed','Service fee'],['Role','Department','Start month','Probation period'],['City','Occupation','Purpose','Tenure']][t]
- rng=random.Random(seed+p);base=rng.randrange(100,900)*10
+ rng=random.Random(seed+p);base=random.Random(seed).randrange(100,900)*10+(p-1)*250 if style>=3 else rng.randrange(100,900)*10
  vals=[['32,000','8,000','2,400','1,500'],[str(base),'+ 500','- 250',str(base+250)],['Fifth day','60 days','30,000','15,000'],['600','2,000','400','540'],['3500','3620','120','55'],['Assistant','Operations','June','90 days'],['Pune','Salaried','Education','12 months']][t]
  for i,(l,v) in enumerate(zip(labels,vals)):
   y=608+i*119
@@ -59,7 +59,7 @@ def build(dest,split,num):
   family=rng.choice([3,4,5] if split=='test' else [0,1,2])
   for j in range(3):
    typ=(b+j)%7 if cond!='same_template' else b%7
-   n=[1,2,3][(b+j)%3];ref='EX'+str(rng.randrange(100000,999999))
+   n=(3 if cond in ('missing_page','shuffle','duplicate') and j==1 else rng.choice([1,2,2,3,4])) if split=='test' else [1,2,3][(b+j)%3];ref='EX'+str(rng.randrange(100000,999999))
    date=f'{rng.randint(1,27):02d}/0{rng.randint(1,9)}/2026'
    owner=NAMES[(NAMES.index(holder)+1)%len(NAMES)] if cond=='mixed_holders' and j==2 else holder
    order=list(range(1,n+1))

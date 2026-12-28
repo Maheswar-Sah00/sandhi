@@ -16,15 +16,19 @@ def download(item):
 if __name__=='__main__':
  out=Path(sys.argv[1]);out.mkdir(exist_ok=False,parents=True)
  with cf.ThreadPoolExecutor(4) as pool:
-  docs=[r for r in pool.map(download,[q for i in [1,2] for q in listing(i)]) if r]
+  docs=[r for r in pool.map(download,[q for i in ([3,4,5] if len(sys.argv)>2 else [1,2]) for q in listing(i)]) if r]
  m=[];ls=[];sources=[]
- for i,(url,ref,blob) in enumerate(docs[:12]):
+ seen=set()
+ if len(sys.argv)>2:
+  seen={json.loads(x)['sha256'] for x in Path(sys.argv[2]).read_text().splitlines()}
+ unique={H(d[2]):d for d in docs if H(d[2]) not in seen}
+ for i,(url,ref,blob) in enumerate(list(unique.values())[:24]):
   d=fitz.open(stream=blob,filetype='pdf')
   if i%3==0:bid=H(('gst'+str(i)).encode())[:16];pos=0
   sources.append(dict(url=url,ref=ref,sha256=H(blob),pages=len(d)))
   for j,page in enumerate(d):
    pos+=1;data=page.get_pixmap(dpi=150,alpha=False).tobytes('png')
-   pid=H(data)[:20];(out/(pid+'.png')).write_bytes(data)
+   pid=H(data+str((i,j)).encode())[:20];(out/(pid+'.png')).write_bytes(data)
    m.append(dict(page_id=pid,bundle_id=bid,position=pos,image=pid+'.png',sha256=H(data)))
    ls.append(dict(page_id=pid,condition='published_circular',start=j==0,fields=dict(type='circular',ref=ref) if j==0 else {}))
  for name,rows in [('manifest',m),('labels',ls),('sources',sources)]:
