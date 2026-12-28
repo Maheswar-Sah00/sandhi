@@ -1,0 +1,26 @@
+{
+  "page_one": 632,
+  "pages": 662,
+  "common_error_reasons": [
+    [
+      "Patram start + Printed page + Previous last page",
+      316
+    ],
+    [
+      "Patram start + Previous last page",
+      52
+    ],
+    [
+      "Patram start + Printed page",
+      43
+    ],
+    [
+      "Patram start + Printed page + Previous last page + Opening",
+      5
+    ],
+    [
+      "Patram start + Printed page + Previous last page + ref",
+      3
+    ]
+  ]
+}

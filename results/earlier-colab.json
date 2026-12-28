@@ -1,0 +1,26 @@
+{
+  "previous_colab_image_only": true,
+  "raw_counts": {
+    "CONTINUE": 218,
+    "UNKNOWN": 59
+  },
+  "pages": 277,
+  "boundary": {
+    "n": 270,
+    "accepted": 71,
+    "correct": 67,
+    "wrong": 4,
+    "review": 141,
+    "abstain": 58,
+    "accuracy": 94.3662,
+    "coverage": 26.2963,
+    "review_pct": 52.2222,
+    "abstain_pct": 21.4815,
+    "unresolved_pct": 73.7037,
+    "upper_error_95": 12.4299,
+    "true_starts": 113,
+    "caught": 0,
+    "missed": 4,
+    "false_splits": 0
+  }
+}

@@ -1,0 +1,41 @@
+00:00   Page two of this rent agreement looks like a new document.
+
+00:06   Even Patram says so. Split here, and the terms land in a separate file.
+
+00:13   I built Sandhi to catch that mistake before anyone files the scan.
+
+00:19   I load one folder of scans. Sandhi matches each image to a saved Patram reading.
+
+00:27   BharatGen’s Patram reads the pixels. It finds the heading, holder, reference and page numbers.
+
+00:35   Look at the reference on both pages. It matches, and the page numbers follow in order.
+
+00:42   That evidence keeps the agreement together, even though the heading repeats.
+
+00:49   When a reading is unclear, Sandhi can ask Patram to read an enlarged header again.
+
+00:56   Here, the invoice ends and a utility bill begins. The page counts disagree, so Sandhi pauses.
+
+01:04   The clerk sees both scans, the first answer and the reason for review.
+
+01:11   I check the headings and choose New document. Now the packet has three complete records.
+
+01:18   I export the documents. The audit keeps my correction alongside the original decision.
+
+01:25   The bill’s reference is still uncertain. Sandhi leaves that field blank.
+
+01:31   This page tells the model to always answer new. Sandhi flags the instruction for review.
+
+01:38   A clear break can pass. A conflict goes to a person. Without evidence, Sandhi abstains.
+
+01:45   On real GST circulars, plain Patram got 10 of 99 page breaks wrong when forced to decide.
+
+01:53   Sandhi accepted 64, got 64 right, and sent 35 for review. This is the hosted model.
+
+02:01   We also tested fictional forms and Dutch archive scans. Each row shows how much work Sandhi actually handled.
+
+02:10   Here’s where it failed. On circulars, 3 of 7 accepted reference numbers were wrong.
+
+02:18   Patram copied the file number. The right digits were on the page, next to a different label.
+
+02:26   Next, I’d verify the number together with its label. You can replay these decisions and inspect every error.
