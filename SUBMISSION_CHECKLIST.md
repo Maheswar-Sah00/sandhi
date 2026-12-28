@@ -15,7 +15,8 @@
 | Reproduce offline | Run python evaluate.py with Python 3.11 or newer. Run python verify_archive.py for the prior audit. | Saved outputs and SHA-256 hashes, no inference needed. |
 | Integrity | [Label isolation](redteam/test_isolation.py), [engine tests](tests/test_image_engine.py), [scoring tests](eval/test_eval.py) | Predictions precede loading scoring labels. Freeze precedes holdout generation. |
 | Working demo | [Browser replay](https://maheswar-sah00.github.io/sandhi/?v=1), [upload app](app/review.py) | Browser uses saved SAMPLE readings. Python supports fresh scans with an authorised GPU. |
-| Video and report | [Muted, captioned film](Sandhi.mp4), [script](docs/Voiceover.txt), [two-page PDF](Sandhi.pdf) | Read the on-screen captions. The speaker's recording is pending. |
+| Video and report | [Muted, captioned film](Sandhi.mp4), [script](docs/Voiceover.txt), [two-page PDF](Sandhi.pdf) | Read the on-screen captions. The final film is intentionally silent and captioned. |
 
 Tests run with python -m unittest redteam.test_isolation tests.test_image_engine eval.test_eval after installing requirements.txt. The clean replay needs only Python. This is a research prototype. A person should check fields, records with multiple holders, and unsupported layouts before filing.
 See the [supplementary Hindi-English development check](results/bilingual-dev/summary.json) for the bilingual examples. It was run after the holdouts and is separate from the frozen table.
+

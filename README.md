@@ -2,7 +2,7 @@
 
 **A repeated heading can split a signed agreement in two. Sandhi checks neighbouring pages before releasing a file.**
 
-[Try the replay](https://maheswar-sah00.github.io/sandhi/?v=1) · [Watch the captioned demo](Sandhi.mp4) · [Two-page report](Sandhi.pdf) · [Track 3 checklist](SUBMISSION_CHECKLIST.md)
+[Try the replay](https://maheswar-sah00.github.io/sandhi/?v=1) · [Watch the captioned demo](https://maheswar-sah00.github.io/sandhi/watch.html) · [Two-page report](Sandhi.pdf) · [Track 3 checklist](SUBMISSION_CHECKLIST.md)
 
 ![A scan goes through Patram, neighbour checks, and review before export](docs/flow.svg)
 
@@ -39,3 +39,4 @@ Patram reads each image and sometimes a larger header crop. The engine compares 
 Every break inside and around a record must be settled. Missing or conflicting fields remain blank. Exporting a record does not verify its contents. There is no external OCR in this path. The [archive](archive/) preserves a separate historical experiment.
 
 The SAMPLE forms use invented data. GST is a custom grouping of published documents. OpenPSS is a small slice of a Dutch benchmark. No real customer files or handwriting-specific evaluation were used.
+
