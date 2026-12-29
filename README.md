@@ -68,7 +68,9 @@ Only the fictional set cleared 70%. On the Dutch scans, every decision still nee
 
 - **Repeated headings.** Reading the printed counter when structured totals disagreed raised SAMPLE coverage to 75.63% (447/447 right). GST stayed at 64.65%.
 - **Wrong identifier.** [GST references](results/transfer/references.json) originally had 3 errors in 7 accepted. Checking the label in both views left 4/4 correct and 20 for review.
-- **Unfamiliar scans.** Patram reported page one on 632 of 662 scans. The guard sends every gap in these two streams to review. A [layout-only control](transfer/) reached 78.01% accuracy at 70.06% coverage on two further streams. That is unsafe for automatic filing.
+- **Unfamiliar scans.** Patram reported page one on 632 of 662 scans. The guard sends every gap in these two streams to review.
+
+**What would it cost to insist on 70%?** We tested a [separate layout classifier](results/transfer/paired_control.json) that compares neighbouring pages and repeated headings. It used no Patram answers. On OpenPSS it got 341/462 right, creating 90 false breaks and missing 31 real breaks. On two more streams it got 443/564 right at 70.06% coverage. That improved on the [first control](results/transfer/comparison.json) by just three correct decisions on each set. We kept it out of the app.
 
 ## 🧪 Reproduce the results
 
