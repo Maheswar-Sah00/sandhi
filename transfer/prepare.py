@@ -12,7 +12,7 @@ def prepare(kind,folder,base):
   source=pq.ParquetFile(base/(stem+'.parquet'))
   counts=collections.Counter(source.read(columns=['stream_id'])[0].to_pylist())
   ordered=sorted(counts,key=lambda k:(counts[k],k))
-  ids=ordered[:22] if kind=='fit' else ordered[18:20]
+  ids=ordered[:22] if kind=='fit' else ordered[:16] if kind=='holdout' else ordered[18:20]
   for b in source.iter_batches(batch_size=128,columns=['stream_id','position','image','label']):
    for r in b.to_pylist():
     if r['stream_id'] in ids:

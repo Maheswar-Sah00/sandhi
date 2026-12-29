@@ -25,3 +25,11 @@ The first two compare the original and revised rules on the same open-weight rea
 A SHA-256 comparison found no identical training images in any of the five evaluation sets. Related templates may still occur. OpenPSS and the extra streams already informed earlier analysis, so this is a replication on known data.
 
 For the packet layout experiment, install NumPy, SciPy, scikit-learn and CatBoost. Run `python -m transfer.paired_control` to select a classifier on 19 grouped source families, then `python -m transfer.paired_control --score` to evaluate the locked code. These commands regenerate results/transfer/paired_control.json. The experiment uses complete packets and no Patram readings. Its errors rule it out for automatic filing.
+
+## Recheck the open-weight experiments
+
+Run `python -S -m transfer.ledger` for the original prompt run and `python -S -m transfer.vector_audit` for the linear classifier. These checks use the published per-page decisions, scores, manifests and labels. They verify the reported counts without rerunning inference. To reproduce the header baseline, run `python -m transfer.header_baseline PATH_TO_SCAN_FOLDERS` with the official-dev and gst scans.
+
+The classifier reads two internal Patram layers on the same page and compares them with the previous page. Its inputs exclude filenames, labels and page numbers supplied by the dataset. Use the private feature export with `python -m transfer.fusion PATH_TO_TRANSFER_RUN` and repeat with `--score` for the combined classifier. The first pass chooses weights on grouped folds and locks source hashes. The second scores the known archive streams. Private vectors and raw transcripts are excluded from this repository.
+
+For the next evaluation, the 16 shortest streams in the LONG test shard are reserved. No scan hash appears in earlier runs. Three streams have a source family in common with training. The primary generalisation check excludes those families. The all-stream result will include them. The linear model is frozen by hash in transfer/holdout.py before the new scans are scored.

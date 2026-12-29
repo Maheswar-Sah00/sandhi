@@ -58,6 +58,23 @@ Accuracy counts accepted decisions only. Coverage tells you how many gaps the cl
 
 **Post-deadline Kaggle replication.** [Patram 1.5 open weights](results/gpu/openpss.json) read all 662 OpenPSS pages and their header crops. The model reported page one 610 times. The original rules accepted 491 of 660 gaps (74.39% coverage), with just 134 right (27.29% accuracy). Every error was a false split. The revised check sent all 660 gaps to review. Run `python -S -m transfer.ledger` to verify both results from [page decisions](results/gpu/openpss.jsonl) and public labels. The ledger omits transcripts.
 
+### Can Patram spot a break without reading the page number?
+
+We trained a classifier on Patram’s internal page features, then compared it with a second approach that also looks at layout across the packet. Training used separate scans. These are **offline experiments on known datasets**. They do not control document release.
+
+| Dataset | Method | Right / accepted | Accuracy | Coverage | Review |
+|---|---|---:|---:|---:|---:|
+| GST | Page features | 99 / 99 | 100% | 100% | 0 |
+| Fictional SAMPLE | Page features | 473 / 473 | 100% | 80.03% | 118 |
+| OpenPSS | Features + layout | 351 / 462 | 75.97% | 70% | 198 |
+| Two additional streams | Features + layout | 490 / 564 | 86.88% | 70.06% | 241 |
+
+The rows use different quotas. On GST, the 70% quota picked only 1 of 16 true starts. At full coverage it found all of them. A simple header matcher also solved GST. The consistent layout makes this a poor test of unfamiliar documents. On SAMPLE, accepting everything made 50 mistakes.
+
+[All page-feature curves](results/vectors/scores.json) · [Combined model and baselines](results/transfer/fusion.json) · Verify the page scores with `python -S -m transfer.vector_audit`.
+
+### What changed in the app?
+
 The [replay](results/transfer/validation.json) uses scans we had already seen. The film and browser demo show the original decisions. New uploads in the Python app use the revised checks.
 
 | Revised checks | Correct / accepted | Sent to review | Coverage |

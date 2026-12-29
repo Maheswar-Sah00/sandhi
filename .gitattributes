@@ -1,3 +1,8 @@
 *.mp4 binary
 *.pdf binary
 *.jsonl -text
+# Preserve byte-level source checksums used in the frozen layout experiment.
+transfer/fusion.py -text
+transfer/paired_control.py -text
+transfer/gpu_score.py -text
+transfer/fit.py -text

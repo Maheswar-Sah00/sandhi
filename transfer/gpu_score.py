@@ -58,7 +58,7 @@ def curve(p,y):
             for v,label,keep in zip(p,y,selected,strict=True)])
     return out
 
-def representation(folder):
+def representation(folder, export=None):
     meta=json.loads((folder/"runtime.json").read_text())
     if (meta["model"],meta["revision"])!=(MODEL,REV):
         raise ValueError("Wrong weights")
@@ -81,12 +81,20 @@ def representation(folder):
                           (z[i]*z[i-1]).sum(1,keepdims=True)])
     model=LogisticRegression(C=10,max_iter=1000).fit(
         np.vstack([pair(*t) for t in train]),np.concatenate([target(*t[:3]) for t in train]))
+    if export is not None:
+        export.mkdir(exist_ok=True,parents=True)
+        np.savez(export/"head.npz",center=center,weight=model.coef_[0],bias=model.intercept_[0])
+        (export/"runtime.json").write_text(json.dumps(meta,indent=2))
     out={}
     for name in ("openpss","unseen","gst","sample","bilingual-dev"):
         d,m,i,x=load(name)
         if hashes.intersection(a["sha256"] for a in m):
             raise ValueError("Training overlap: "+name)
         p=model.predict_proba(pair(d,m,i,x))[:,1]
+        if export is not None:
+            rows_out=[dict(page_id=m[j]["page_id"],sha256=m[j]["sha256"],start_score=float(v))
+                      for j,v in zip(i,p,strict=True)]
+            (export/(name+".jsonl")).write_text("".join(json.dumps(r)+"\n" for r in rows_out))
         out[name]=curve(p,target(d,m,i))
     return out
 
