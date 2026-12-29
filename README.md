@@ -56,7 +56,15 @@ Accuracy counts accepted decisions only. Coverage tells you how many gaps the cl
 
 ## 🔎 After the first failure
 
-These [follow-up checks](results/transfer/validation.json) reuse known scans. The table above and the film preserve the original results.
+The [replay](results/transfer/validation.json) uses scans we had already seen. The film and browser demo show the original decisions. New uploads in the Python app use the revised checks.
+
+| Revised checks | Correct / accepted | Sent to review | Coverage |
+|---|---:|---:|---:|
+| SAMPLE (fictional) | 447 / 447 | 144 / 591 | 75.63% |
+| GST circulars | 64 / 64 | 35 / 99 | 64.65% |
+| OpenPSS LONG | No decisions accepted | 660 / 660 | 0% |
+
+Only the fictional set cleared 70%. On the Dutch scans, every decision still needs a person. With no accepted decisions, accuracy is undefined.
 
 - **Repeated headings.** Reading the printed counter when structured totals disagreed raised SAMPLE coverage to 75.63% (447/447 right). GST stayed at 64.65%.
 - **Wrong identifier.** [GST references](results/transfer/references.json) originally had 3 errors in 7 accepted. Checking the label in both views left 4/4 correct and 20 for review.

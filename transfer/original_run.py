@@ -1,3 +1,4 @@
+from transfer.mount import pages
 """Batched open-weight replication of the original JSON prompts. No labels."""
 import time,json,io,zipfile,math
 from pathlib import Path
@@ -35,7 +36,7 @@ def run_original(folder,output,sets):
    print('reducing batch',type(exc).__name__,flush=True)
   torch.cuda.empty_cache();h=len(images)//2
   return safe(images[:h],prompt)+safe(images[h:],prompt)
- with zipfile.ZipFile(folder) as z:
+ with pages(folder) as z:
   for name in sets:
    manifest=list(map(json.loads,z.read(name+'/manifest.jsonl').splitlines()))
    bs=6 if name=='openpss' else 3

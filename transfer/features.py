@@ -1,3 +1,4 @@
+from transfer.mount import pages
 """One forward pass per page. No text, labels or identifiers enter Patram."""
 from pathlib import Path
 import zipfile,time,json,hashlib,io,itertools
@@ -33,7 +34,7 @@ def run(folder,output):
   return safe(images[:h])+safe(images[h:])
  meta=dict(model=MODEL,revision=REV,prompt=PROMPT,runtime=reader.runtime,options=options)
  (output/'runtime.json').write_text(json.dumps(meta))
- with zipfile.ZipFile(folder) as z:
+ with pages(folder) as z:
   for name in ['openpss','gst','sample','dev','official-dev','fit','bilingual-dev','unseen']:
    rows=list(map(json.loads,z.read(name+'/manifest.jsonl').splitlines()))
    start=time.monotonic();features=[]

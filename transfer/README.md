@@ -11,3 +11,15 @@ Reproduce from the repository root with Python 3.12, NumPy and scikit-learn 1.7.
 Run python -m transfer.replay to check the follow-up boundary and reference decisions against the saved results without GPU inference. When a transcription has a unique valid page counter, the new policy can use it to resolve a conflicting total or a header-only start guess without pagination. It requires a second structural cue, keeps the original uncertainty on fields and does not unblock injection warnings. The threshold and tie rules were committed at b07730d before scoring the follow-up. Development used separate packets but the original errors were already known. The original results remain at results/{sample,gst,openpss}. No new score here is a blind test.
 
 The app now uses this safeguard. Reference values on a circular require a unique label-linked match even when only the cropped view recognises a circular. Repeated first-page claims trigger a manual hold. All 660 OpenPSS gaps are therefore unresolved. Zero accepted gaps means accuracy is undefined.
+
+## Post-deadline GPU replication protocol
+
+Use the same manifest order whether Kaggle expands the dataset or leaves pages.zip intact. From the repository root, run these commands on the downloaded exports.
+
+    python -m transfer.gpu_score original-archive
+    python -m transfer.gpu_score original-forms
+    python -m transfer.gpu_score transfer-run
+
+The first two compare the original and revised rules on the same open-weight readings. The third trains a separate logistic classifier on adjacent Patram page vectors from fit, dev and official-dev. It rejects exact train/test image overlap. We rank predictions by distance from 0.5 at 50%, 70%, 80% and full coverage. The separate 0.99 score cutoff is exploratory. It offers no guarantee of 99% accuracy. Fixed quotas measure the cost of accepting more decisions and are never used to release documents in the app.
+
+A SHA-256 comparison found no identical training images in any of the five evaluation sets. Related templates may still occur. OpenPSS and the extra streams already informed earlier analysis, so this is a replication on known data.
