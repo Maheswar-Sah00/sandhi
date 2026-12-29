@@ -5,7 +5,8 @@ import json, sys
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import normalize
-from reader import MODEL, REV, PROMPT, SECOND_PROMPT, digest, parse
+from reader import MODEL, REV, PROMPT, SECOND_PROMPT, digest, parse, doubtful
+from .prompt import PROMPT as VECTOR_PROMPT
 from engine import decide
 from eval import metrics
 from .fit import inputs, rows, target, choose
@@ -30,8 +31,14 @@ def original(folder, name):
             raise ValueError("Unexpected model or prompt")
         if any(b[k]!=v for k,v in parse(b["raw"]).items()):
             raise ValueError("Inconsistent raw output")
-        if b.get("second_reading") and b["second_reading"]["prompt_hash"]!=digest(SECOND_PROMPT):
+        crop=b.get("second_reading")
+        if bool(crop)!=bool(doubtful(b)):
+            raise ValueError("Missing or unexpected crop")
+        if crop and crop["prompt_hash"]!=digest(SECOND_PROMPT):
             raise ValueError("Unexpected crop prompt")
+        parsed=parse(crop["raw"]) if crop else dict(fields=None,start=None,text="")
+        if (b["second"],b["second_start"],b["second_text"])!=(parsed["fields"],parsed["start"],parsed["text"]):
+            raise ValueError("Inconsistent crop output")
         groups[a["bundle_id"]].append(b)
     predictions = {fn.__name__:{r["page_id"]:r["boundary"] for seq in groups.values()
                                  for r in fn(seq)[1:]} for fn in (decide,checked)}
@@ -55,6 +62,8 @@ def representation(folder):
     meta=json.loads((folder/"runtime.json").read_text())
     if (meta["model"],meta["revision"])!=(MODEL,REV):
         raise ValueError("Wrong weights")
+    if meta["prompt"]!=VECTOR_PROMPT:
+        raise ValueError("Unexpected vector prompt")
     def load(name):
         d,m,i,r=verify(folder,name)
         x=np.load(folder/(name+".npy")).astype("float32")
@@ -83,6 +92,10 @@ def representation(folder):
 
 if __name__=="__main__":
     folder=Path(sys.argv[1])
+    expected={"original-forms":{"gst","sample","dev","bilingual-dev","official-dev"},
+              "original-archive":{"openpss"}}
+    if folder.name in expected and {p.stem for p in folder.glob("*.jsonl")}!=expected[folder.name]:
+        raise ValueError("Incomplete or unexpected splits")
     result=representation(folder) if folder.name=="transfer-run" else {
         f.stem:original(folder,f.stem) for f in sorted(folder.glob("*.jsonl"))}
     if not result:
