@@ -1,0 +1,54 @@
+{
+  "runtime": {
+    "gpu": "Tesla T4",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.6",
+    "precision": "torch.bfloat16",
+    "quantization": "nf4"
+  },
+  "model": "bharatgenai/Patram1.5-7B",
+  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "prompt_hash": "8e0ff48361066ac913e790e3548908c99a9d87ae8e2e002e3a053a4a2807d2f1",
+  "source_sha256": "4105e2e7101fe2047059835eacc989e9ea6a936eb370a4e6f658dc6db8504c12",
+  "scores": {
+    "decide": {
+      "n": 660,
+      "accepted": 491,
+      "correct": 134,
+      "wrong": 357,
+      "review": 169,
+      "abstain": 0,
+      "accuracy": 27.2912,
+      "coverage": 74.3939,
+      "review_pct": 25.6061,
+      "abstain_pct": 0.0,
+      "unresolved_pct": 25.6061,
+      "upper_error_95": 76.0091,
+      "true_starts": 170,
+      "caught": 134,
+      "missed": 0,
+      "false_splits": 357
+    },
+    "checked": {
+      "n": 660,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "review": 660,
+      "abstain": 0,
+      "accuracy": null,
+      "coverage": 0.0,
+      "review_pct": 100.0,
+      "abstain_pct": 0.0,
+      "unresolved_pct": 100.0,
+      "upper_error_95": null,
+      "true_starts": 170,
+      "caught": 0,
+      "missed": 0,
+      "false_splits": 0
+    }
+  },
+  "pages": 662,
+  "page_one": 610,
+  "crops": 662
+}

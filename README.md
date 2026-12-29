@@ -56,6 +56,8 @@ Accuracy counts accepted decisions only. Coverage tells you how many gaps the cl
 
 ## 🔎 After the first failure
 
+**Post-deadline Kaggle replication.** [Patram 1.5 open weights](results/gpu/openpss.json) read all 662 OpenPSS pages and their header crops. The model reported page one 610 times. The original rules accepted 491 of 660 gaps (74.39% coverage), with just 134 right (27.29% accuracy). Every error was a false split. The revised check sent all 660 gaps to review. Run `python -S -m transfer.ledger` to verify both results from [page decisions](results/gpu/openpss.jsonl) and public labels. The ledger omits transcripts.
+
 The [replay](results/transfer/validation.json) uses scans we had already seen. The film and browser demo show the original decisions. New uploads in the Python app use the revised checks.
 
 | Revised checks | Correct / accepted | Sent to review | Coverage |
